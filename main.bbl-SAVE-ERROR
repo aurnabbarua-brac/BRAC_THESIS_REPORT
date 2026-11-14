@@ -1,0 +1,800 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{ynt/global//global/global/global}
+    \entry{Oily_skin}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=c994514d23514e4588a0c1fbba67c04d}{%
+           family={Rizer},
+           familyi={R\bibinitperiod},
+           given={R.\bibnamedelimi L.},
+           giveni={R\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=ba2792bf572a75701d5a3b1e579d350a}{%
+           family={Elsner},
+           familyi={E\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=6dd33d87199fe014396f1896aaa32111}{%
+           family={Maibach},
+           familyi={M\bibinitperiod},
+           given={H.\bibnamedelimi I.},
+           giveni={H\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=edfe5db53cb365dedcd1a72b13097f8f}{%
+           family={Merk},
+           familyi={M\bibinitperiod},
+           given={H.\bibnamedelimi F.},
+           giveni={H\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+      }
+      \list{location}{2}{%
+        {Berlin}%
+        {Heidelberg}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{c994514d23514e4588a0c1fbba67c04d}
+      \strng{fullhash}{c994514d23514e4588a0c1fbba67c04d}
+      \strng{fullhashraw}{c994514d23514e4588a0c1fbba67c04d}
+      \strng{bibnamehash}{c994514d23514e4588a0c1fbba67c04d}
+      \strng{authorbibnamehash}{c994514d23514e4588a0c1fbba67c04d}
+      \strng{authornamehash}{c994514d23514e4588a0c1fbba67c04d}
+      \strng{authorfullhash}{c994514d23514e4588a0c1fbba67c04d}
+      \strng{authorfullhashraw}{c994514d23514e4588a0c1fbba67c04d}
+      \strng{editorbibnamehash}{413f45292b81d4a556dabd2505c4e1b3}
+      \strng{editornamehash}{3b7f2dd9c641119f434a553749d88069}
+      \strng{editorfullhash}{413f45292b81d4a556dabd2505c4e1b3}
+      \strng{editorfullhashraw}{413f45292b81d4a556dabd2505c4e1b3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Cosmetics}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Oily Skin: Claim Support Strategies}
+      \field{year}{1999}
+      \field{pages}{81\bibrangedash 91}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1007/978-3-642-59869-2_6
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/978-3-642-59869-2_6
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/978-3-642-59869-2_6
+      \endverb
+    \endentry
+    \entry{Human_skin}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=6215c5b23657d53b512034189309962c}{%
+           family={McGrath},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=256621324f9d2a1e252c6b45de3ab359}{%
+           family={Eady},
+           familyi={E\bibinitperiod},
+           given={R.\bibnamedelimi A.\bibnamedelimi J.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=ff207604d9f4b6c0d5cd0a64455a49a1}{%
+           family={Pope},
+           familyi={P\bibinitperiod},
+           given={F.\bibnamedelimi M.},
+           giveni={F\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=9bfd147fcdfdd7b2f5e4706f33cf7f54}{%
+           family={Burns},
+           familyi={B\bibinitperiod},
+           given={Tony},
+           giveni={T\bibinitperiod}}}%
+        {{hash=c23117eae4f0cf79770b44dd95f3723f}{%
+           family={Breathnach},
+           familyi={B\bibinitperiod},
+           given={Stephen},
+           giveni={S\bibinitperiod}}}%
+        {{hash=d8bc7a25c66f3860c78e0c001c338a0e}{%
+           family={Cox},
+           familyi={C\bibinitperiod},
+           given={Neil},
+           giveni={N\bibinitperiod}}}%
+        {{hash=4f3e99b66980354eedb4df2c43127e87}{%
+           family={Griffiths},
+           familyi={G\bibinitperiod},
+           given={Christopher},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Blackwell Science}%
+      }
+      \strng{namehash}{7b6fa83c7d5183861a99dcb12eeb258f}
+      \strng{fullhash}{cc1e573c37049b4861ae38e6629cfc6d}
+      \strng{fullhashraw}{cc1e573c37049b4861ae38e6629cfc6d}
+      \strng{bibnamehash}{cc1e573c37049b4861ae38e6629cfc6d}
+      \strng{authorbibnamehash}{cc1e573c37049b4861ae38e6629cfc6d}
+      \strng{authornamehash}{7b6fa83c7d5183861a99dcb12eeb258f}
+      \strng{authorfullhash}{cc1e573c37049b4861ae38e6629cfc6d}
+      \strng{authorfullhashraw}{cc1e573c37049b4861ae38e6629cfc6d}
+      \strng{editorbibnamehash}{e8eac52dacf35ad7f541cd8d6918b803}
+      \strng{editornamehash}{8d3228d1c22f63c3e1488e647609399d}
+      \strng{editorfullhash}{e8eac52dacf35ad7f541cd8d6918b803}
+      \strng{editorfullhashraw}{e8eac52dacf35ad7f541cd8d6918b803}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Rook's Textbook of Dermatology}
+      \field{edition}{7}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Anatomy and Organization of Human Skin}
+      \field{year}{2004}
+      \field{pages}{3.1\bibrangedash 3.84}
+      \range{pages}{-1}
+      \verb{urlraw}
+      \verb https://www.blackwellpublishing.com/content/bpl_images/content_store/sample_chapter/0632064293/dermchap3.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.blackwellpublishing.com/content/bpl_images/content_store/sample_chapter/0632064293/dermchap3.pdf
+      \endverb
+    \endentry
+    \entry{Acne_disease}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=b7df3d8bee1aec28d077848b81347ac7}{%
+           family={Tugba\bibnamedelimb Kevser\bibnamedelima Uzuncakmak},
+           familyi={T\bibinitperiod\bibinitdelim K\bibinitperiod\bibinitdelim U\bibinitperiod},
+           given={Necmettin\bibnamedelima Akdeniz},
+           giveni={N\bibinitperiod\bibinitdelim A\bibinitperiod},
+           suffix={Ayse\bibnamedelimb Serap\bibnamedelima Karadag},
+           suffixi={A\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \strng{namehash}{b7df3d8bee1aec28d077848b81347ac7}
+      \strng{fullhash}{b7df3d8bee1aec28d077848b81347ac7}
+      \strng{fullhashraw}{b7df3d8bee1aec28d077848b81347ac7}
+      \strng{bibnamehash}{b7df3d8bee1aec28d077848b81347ac7}
+      \strng{authorbibnamehash}{b7df3d8bee1aec28d077848b81347ac7}
+      \strng{authornamehash}{b7df3d8bee1aec28d077848b81347ac7}
+      \strng{authorfullhash}{b7df3d8bee1aec28d077848b81347ac7}
+      \strng{authorfullhashraw}{b7df3d8bee1aec28d077848b81347ac7}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{EMJ Dermatology}
+      \field{note}{Accessed: 17 October 2026}
+      \field{number}{1}
+      \field{title}{Acne and Systemic Diseases}
+      \field{volume}{3}
+      \field{year}{2015}
+      \field{pages}{73\bibrangedash 78}
+      \range{pages}{6}
+      \verb{urlraw}
+      \verb https://www.emjreviews.com/wp-content/uploads/2018/02/Acne-and-Systemic-Diseases-1.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.emjreviews.com/wp-content/uploads/2018/02/Acne-and-Systemic-Diseases-1.pdf
+      \endverb
+    \endentry
+    \entry{Eczema_disease}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=80ef643badd73f6432045a352692e133}{%
+           family={{National Eczema Society}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {National Eczema Society}%
+      }
+      \strng{namehash}{80ef643badd73f6432045a352692e133}
+      \strng{fullhash}{80ef643badd73f6432045a352692e133}
+      \strng{fullhashraw}{80ef643badd73f6432045a352692e133}
+      \strng{bibnamehash}{80ef643badd73f6432045a352692e133}
+      \strng{authorbibnamehash}{80ef643badd73f6432045a352692e133}
+      \strng{authornamehash}{80ef643badd73f6432045a352692e133}
+      \strng{authorfullhash}{80ef643badd73f6432045a352692e133}
+      \strng{authorfullhashraw}{80ef643badd73f6432045a352692e133}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Eczema and its Management: A Guide for Healthcare Professionals}
+      \field{year}{2018}
+      \verb{urlraw}
+      \verb https://www.eczema.org.uk/wp-content/uploads/Healthcare-Professionals-Guide-June-2018.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.eczema.org.uk/wp-content/uploads/Healthcare-Professionals-Guide-June-2018.pdf
+      \endverb
+    \endentry
+    \entry{Burn_skin}{report}{}{}
+      \name{author}{6}{}{%
+        {{hash=01726a93a8e2f44701588441b69d6a1f}{%
+           family={Baron},
+           familyi={B\bibinitperiod},
+           given={Doug},
+           giveni={D\bibinitperiod}}}%
+        {{hash=a1d17e8c780fbeb0d3519b0ccd40d364}{%
+           family={Keast},
+           familyi={K\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=c74c86b6c11554fc857f29ee8342383b}{%
+           family={Ketchen},
+           familyi={K\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod}}}%
+        {{hash=fddef03989d97b465c6af00a87d4cc74}{%
+           family={McCallum},
+           familyi={M\bibinitperiod},
+           given={Crystal},
+           giveni={C\bibinitperiod}}}%
+        {{hash=7e1cebe3b280c577de2f1c6ef88a087e}{%
+           family={Orsted},
+           familyi={O\bibinitperiod},
+           given={Heather\bibnamedelima L.},
+           giveni={H\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=396e21c87176c6addaf882a42124117c}{%
+           family={Rosenthal},
+           familyi={R\bibinitperiod},
+           given={Sue},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Wounds Canada}%
+      }
+      \strng{namehash}{d0e33a7f0edfd3fceb9dd10e4a3d1dd8}
+      \strng{fullhash}{3283a862788b3a93f3bf09bbd4340e50}
+      \strng{fullhashraw}{3283a862788b3a93f3bf09bbd4340e50}
+      \strng{bibnamehash}{3283a862788b3a93f3bf09bbd4340e50}
+      \strng{authorbibnamehash}{3283a862788b3a93f3bf09bbd4340e50}
+      \strng{authornamehash}{d0e33a7f0edfd3fceb9dd10e4a3d1dd8}
+      \strng{authorfullhash}{3283a862788b3a93f3bf09bbd4340e50}
+      \strng{authorfullhashraw}{3283a862788b3a93f3bf09bbd4340e50}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 17 October 2026}
+      \field{series}{Care at Home Series}
+      \field{title}{Burns: Preventing and Managing Skin Injuries}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://www.woundscanada.ca/docman/public/patient-or-caregiver/1848-home-care-burns-1958e/file
+      \endverb
+      \verb{url}
+      \verb https://www.woundscanada.ca/docman/public/patient-or-caregiver/1848-home-care-burns-1958e/file
+      \endverb
+    \endentry
+    \entry{Chelliah2024ExplainableSkin}{inproceedings}{}{}
+      \name{author}{6}{}{%
+        {{hash=327d7d829a5b2902e6bb7e9a1aab32b3}{%
+           family={Chelliah},
+           familyi={C\bibinitperiod},
+           given={Balika\bibnamedelima J.},
+           giveni={B\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=1e5dcd8c78d78a69494cda615a094e69}{%
+           family={Tilak},
+           familyi={T\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=5ff95e979e8649fd7a58786d57ec5edf}{%
+           family={Senthilselvi},
+           familyi={S\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3f19f4a151eec07261b27867d73f8ea4}{%
+           family={Arunprasad},
+           familyi={A\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=0270c6959bf900347882790ac0a6caeb}{%
+           family={Pranav},
+           familyi={P\bibinitperiod},
+           given={R.\bibnamedelimi P.},
+           giveni={R\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=b5441451328b5b56758e798682ae5334}{%
+           family={Pandi},
+           familyi={P\bibinitperiod},
+           given={S.\bibnamedelimi Senthil},
+           giveni={S\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{d4121be63ba8bb0530f57d9b41c72d1c}
+      \strng{fullhash}{4f1ecb00cabf4d494d36cb764e9ae32f}
+      \strng{fullhashraw}{4f1ecb00cabf4d494d36cb764e9ae32f}
+      \strng{bibnamehash}{4f1ecb00cabf4d494d36cb764e9ae32f}
+      \strng{authorbibnamehash}{4f1ecb00cabf4d494d36cb764e9ae32f}
+      \strng{authornamehash}{d4121be63ba8bb0530f57d9b41c72d1c}
+      \strng{authorfullhash}{4f1ecb00cabf4d494d36cb764e9ae32f}
+      \strng{authorfullhashraw}{4f1ecb00cabf4d494d36cb764e9ae32f}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2024 2nd International Conference on Advances in Computation, Communication and Information Technology (ICAICCIT)}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{A Novel Approach to Interpret Multiclass Skin Disease Using Explainable AI}
+      \field{year}{2024}
+      \field{pages}{761\bibrangedash 766}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/ICAICCIT64383.2024.10912321
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1109/ICAICCIT64383.2024.10912321
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1109/ICAICCIT64383.2024.10912321
+      \endverb
+    \endentry
+    \entry{Mohan2024SkinDisease}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=cca4752ac19c355824df97a57e8f59f8}{%
+           family={Mohan},
+           familyi={M\bibinitperiod},
+           given={Jayanth},
+           giveni={J\bibinitperiod}}}%
+        {{hash=6e0aea9bd5ba86a7050d3e022127836f}{%
+           family={Sivasubramanian},
+           familyi={S\bibinitperiod},
+           given={Arrun},
+           giveni={A\bibinitperiod}}}%
+        {{hash=28979b6b74cc61a2d49eab6dad9154e6}{%
+           family={Sowmya},
+           familyi={S\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=937565a2691acb753d5e1699c09c59ab}{%
+           family={Ravi},
+           familyi={R\bibinitperiod},
+           given={Vinayakumar},
+           giveni={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{43eeefd79c02c41b8dd621b4edf4d1d8}
+      \strng{fullhash}{8657091c1b8b46e961298677045675ff}
+      \strng{fullhashraw}{8657091c1b8b46e961298677045675ff}
+      \strng{bibnamehash}{8657091c1b8b46e961298677045675ff}
+      \strng{authorbibnamehash}{8657091c1b8b46e961298677045675ff}
+      \strng{authornamehash}{43eeefd79c02c41b8dd621b4edf4d1d8}
+      \strng{authorfullhash}{8657091c1b8b46e961298677045675ff}
+      \strng{authorfullhashraw}{8657091c1b8b46e961298677045675ff}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{arXiv preprint arXiv:2407.14757}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Enhancing Skin Disease Classification Leveraging Transformer-based Deep Learning Architectures and Explainable AI}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2407.14757
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2407.14757
+      \endverb
+    \endentry
+    \entry{Abbas2025SkinPrediction}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=55ed0b865eace7c033a9d57cc92d3509}{%
+           family={Abbas},
+           familyi={A\bibinitperiod},
+           given={Sagheer},
+           giveni={S\bibinitperiod}}}%
+        {{hash=8d81e3498276cadcaa4271a156653c7e}{%
+           family={Ahmed},
+           familyi={A\bibinitperiod},
+           given={Fahad},
+           giveni={F\bibinitperiod}}}%
+        {{hash=c2d59b32342f5b06672fae1eb7ce2e26}{%
+           family={Khan},
+           familyi={K\bibinitperiod},
+           given={Wasim\bibnamedelima Ahmad},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=2c98cb426a0df859c5498450ad4ea3c6}{%
+           family={Ahmad},
+           familyi={A\bibinitperiod},
+           given={Munir},
+           giveni={M\bibinitperiod}}}%
+        {{hash=8a8b25c3a0eeacdc8e7bae17474b7abb}{%
+           family={Khan},
+           familyi={K\bibinitperiod},
+           given={Muhammad\bibnamedelima Adnan},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=fd7ed3c8d254fcc8382596fb804fde06}{%
+           family={Ghazal},
+           familyi={G\bibinitperiod},
+           given={Taher\bibnamedelima M.},
+           giveni={T\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Nature Portfolio}%
+      }
+      \strng{namehash}{bbe5303c7d88135a899b2fb310244068}
+      \strng{fullhash}{4581c2c54c4dfed70675d3cf9f579861}
+      \strng{fullhashraw}{4581c2c54c4dfed70675d3cf9f579861}
+      \strng{bibnamehash}{4581c2c54c4dfed70675d3cf9f579861}
+      \strng{authorbibnamehash}{4581c2c54c4dfed70675d3cf9f579861}
+      \strng{authornamehash}{bbe5303c7d88135a899b2fb310244068}
+      \strng{authorfullhash}{4581c2c54c4dfed70675d3cf9f579861}
+      \strng{authorfullhashraw}{4581c2c54c4dfed70675d3cf9f579861}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scientific Reports}
+      \field{note}{Accessed: 17 October 2026}
+      \field{number}{1}
+      \field{title}{Intelligent Skin Disease Prediction System Using Transfer Learning and Explainable Artificial Intelligence}
+      \field{volume}{15}
+      \field{year}{2025}
+      \field{pages}{1746}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41598-024-83966-4
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1038/s41598-024-83966-4
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1038/s41598-024-83966-4
+      \endverb
+    \endentry
+    \entry{Alrahhal2025GCViT}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=7ce1f3db774ced884f6a39e217a8afd9}{%
+           family={Alrahhal},
+           familyi={A\bibinitperiod},
+           given={Maher},
+           giveni={M\bibinitperiod}}}%
+        {{hash=84d101cc1314177656d89c45235c1d89}{%
+           family={Al-Shabi},
+           familyi={A\bibinithyphendelim S\bibinitperiod},
+           given={Mohammad\bibnamedelimb Ahmad\bibnamedelima Qasim},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim Q\bibinitperiod}}}%
+        {{hash=6e9b25e9700704089acd5a70c575a12a}{%
+           family={Bonny},
+           familyi={B\bibinitperiod},
+           given={Talal},
+           giveni={T\bibinitperiod}}}%
+        {{hash=73203c20965b032770a15310addbee54}{%
+           family={Hamad},
+           familyi={H\bibinitperiod},
+           given={Mawieh},
+           giveni={M\bibinitperiod}}}%
+        {{hash=03dd7c51077f5f83a032bfd7d293c245}{%
+           family={Hussain},
+           familyi={H\bibinitperiod},
+           given={Abir\bibnamedelima Jaafar},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=c4f44124c55b588beab294b59e078faa}{%
+           family={Al\bibnamedelima Yateem},
+           familyi={A\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           given={Nabeel},
+           giveni={N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{34411250ea679b0f1984e5993255902a}
+      \strng{fullhash}{592e8fa5406d522b8bfa045268bed23b}
+      \strng{fullhashraw}{592e8fa5406d522b8bfa045268bed23b}
+      \strng{bibnamehash}{592e8fa5406d522b8bfa045268bed23b}
+      \strng{authorbibnamehash}{592e8fa5406d522b8bfa045268bed23b}
+      \strng{authornamehash}{34411250ea679b0f1984e5993255902a}
+      \strng{authorfullhash}{592e8fa5406d522b8bfa045268bed23b}
+      \strng{authorfullhashraw}{592e8fa5406d522b8bfa045268bed23b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{2025 Advances in Science and Engineering Technology International Conferences (ASET)}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Explainable Skin Condition Classification Using GCViT with Grad-CAM Visualization: A Multi-Class Analysis of Eczema and Related Dermatoses}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.1109/ASET66891.2025.11428148
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1109/ASET66891.2025.11428148
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1109/ASET66891.2025.11428148
+      \endverb
+    \endentry
+    \entry{MendeleySkinDataset}{misc}{}{}
+      \name{author}{4}{}{%
+        {{hash=c42d31a43f835e5b8273ef34a2c65e3d}{%
+           family={Ansari},
+           familyi={A\bibinitperiod},
+           given={Afza\bibnamedelima Mehak},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=848d52f53fdb06a5ec342e95e5629a8c}{%
+           family={Shakeel},
+           familyi={S\bibinitperiod},
+           given={Laiba},
+           giveni={L\bibinitperiod}}}%
+        {{hash=328ca1586ca3bb3c2c4917f1d7163776}{%
+           family={Bin\bibnamedelima Qasim},
+           familyi={B\bibinitperiod\bibinitdelim Q\bibinitperiod},
+           given={Syed\bibnamedelima Muhammad},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=d87b71f2db0bf27581f0675b02f454c2}{%
+           family={Parveen},
+           familyi={P\bibinitperiod},
+           given={Misbah},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Mendeley Data}%
+      }
+      \strng{namehash}{726796c657d8bcaf9f2a1a83b6b8afbf}
+      \strng{fullhash}{f0eb6da35e3c5c0f0e4f13d802e178d8}
+      \strng{fullhashraw}{f0eb6da35e3c5c0f0e4f13d802e178d8}
+      \strng{bibnamehash}{f0eb6da35e3c5c0f0e4f13d802e178d8}
+      \strng{authorbibnamehash}{f0eb6da35e3c5c0f0e4f13d802e178d8}
+      \strng{authornamehash}{726796c657d8bcaf9f2a1a83b6b8afbf}
+      \strng{authorfullhash}{f0eb6da35e3c5c0f0e4f13d802e178d8}
+      \strng{authorfullhashraw}{f0eb6da35e3c5c0f0e4f13d802e178d8}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Multi-Class Skin Disease Image Dataset with Severity Levels}
+      \field{version}{3}
+      \field{year}{2026}
+      \verb{doi}
+      \verb 10.17632/6sjcrtg54p.3
+      \endverb
+      \verb{urlraw}
+      \verb https://data.mendeley.com/datasets/6sjcrtg54p/3
+      \endverb
+      \verb{url}
+      \verb https://data.mendeley.com/datasets/6sjcrtg54p/3
+      \endverb
+    \endentry
+    \entry{WHO2026}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=531217507bec092b6ec36c0f78f46736}{%
+           family={{World Health Organization}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {World Health Organization}%
+      }
+      \strng{namehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{fullhash}{531217507bec092b6ec36c0f78f46736}
+      \strng{fullhashraw}{531217507bec092b6ec36c0f78f46736}
+      \strng{bibnamehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authorbibnamehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authornamehash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authorfullhash}{531217507bec092b6ec36c0f78f46736}
+      \strng{authorfullhashraw}{531217507bec092b6ec36c0f78f46736}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Global Action Plan on Skin Diseases 2026--2035: Skin Health for All}
+      \field{type}{Draft for Review}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://cdn.who.int/media/docs/default-source/ntds/skin-ntds/draft-for-review---global-action-plan-on-skin-diseases----skin-health-for-all.pdf
+      \endverb
+      \verb{url}
+      \verb https://cdn.who.int/media/docs/default-source/ntds/skin-ntds/draft-for-review---global-action-plan-on-skin-diseases----skin-health-for-all.pdf
+      \endverb
+    \endentry
+    \entry{GeeksforGeeksLIME}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f1e069787ece74531d112559945c6871}{%
+           family={{GeeksforGeeks}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{f1e069787ece74531d112559945c6871}
+      \strng{fullhash}{f1e069787ece74531d112559945c6871}
+      \strng{fullhashraw}{f1e069787ece74531d112559945c6871}
+      \strng{bibnamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authorbibnamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authornamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authorfullhash}{f1e069787ece74531d112559945c6871}
+      \strng{authorfullhashraw}{f1e069787ece74531d112559945c6871}
+      \field{extraname}{1}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.geeksforgeeks.org/artificial-intelligence/introduction-to-explainable-aixai-using-lime/}}
+      \field{note}{Accessed: 13 November 2026}
+      \field{title}{Explainable AI(XAI) Using LIME}
+    \endentry
+    \entry{GeeksforGeeksCNN}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f1e069787ece74531d112559945c6871}{%
+           family={{GeeksforGeeks}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{f1e069787ece74531d112559945c6871}
+      \strng{fullhash}{f1e069787ece74531d112559945c6871}
+      \strng{fullhashraw}{f1e069787ece74531d112559945c6871}
+      \strng{bibnamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authorbibnamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authornamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authorfullhash}{f1e069787ece74531d112559945c6871}
+      \strng{authorfullhashraw}{f1e069787ece74531d112559945c6871}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.geeksforgeeks.org/machine-learning/introduction-convolution-neural-network/}}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Introduction to Convolution Neural Network}
+    \endentry
+    \entry{GeeksforGeeksTransferLearning}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f1e069787ece74531d112559945c6871}{%
+           family={{GeeksforGeeks}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{f1e069787ece74531d112559945c6871}
+      \strng{fullhash}{f1e069787ece74531d112559945c6871}
+      \strng{fullhashraw}{f1e069787ece74531d112559945c6871}
+      \strng{bibnamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authorbibnamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authornamehash}{f1e069787ece74531d112559945c6871}
+      \strng{authorfullhash}{f1e069787ece74531d112559945c6871}
+      \strng{authorfullhashraw}{f1e069787ece74531d112559945c6871}
+      \field{extraname}{3}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.geeksforgeeks.org/machine-learning/ml-introduction-to-transfer-learning/}}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Introduction to Transfer Learning}
+    \endentry
+    \entry{Dry_skin}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=4ee2ee334e30615da7611875b343164b}{%
+           family={{NHS Nottingham and Nottinghamshire ICB}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {NHS Nottingham}%
+        {Nottinghamshire ICB}%
+      }
+      \strng{namehash}{4ee2ee334e30615da7611875b343164b}
+      \strng{fullhash}{4ee2ee334e30615da7611875b343164b}
+      \strng{fullhashraw}{4ee2ee334e30615da7611875b343164b}
+      \strng{bibnamehash}{4ee2ee334e30615da7611875b343164b}
+      \strng{authorbibnamehash}{4ee2ee334e30615da7611875b343164b}
+      \strng{authornamehash}{4ee2ee334e30615da7611875b343164b}
+      \strng{authorfullhash}{4ee2ee334e30615da7611875b343164b}
+      \strng{authorfullhashraw}{4ee2ee334e30615da7611875b343164b}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Dry Skin (Mild): Self-care Information}
+      \field{type}{Patient Information Leaflet}
+      \verb{urlraw}
+      \verb https://www.nottsapc.nhs.uk/media/z2rc4zht/dry_skin-mild-_self-care_apc.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.nottsapc.nhs.uk/media/z2rc4zht/dry_skin-mild-_self-care_apc.pdf
+      \endverb
+    \endentry
+    \entry{KaggleSkinTypesDataset}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=e36bbae0016cd87b4cd47651e44bbecc}{%
+           family={{shakyadissanayake}},
+           familyi={s\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Kaggle}%
+      }
+      \strng{namehash}{e36bbae0016cd87b4cd47651e44bbecc}
+      \strng{fullhash}{e36bbae0016cd87b4cd47651e44bbecc}
+      \strng{fullhashraw}{e36bbae0016cd87b4cd47651e44bbecc}
+      \strng{bibnamehash}{e36bbae0016cd87b4cd47651e44bbecc}
+      \strng{authorbibnamehash}{e36bbae0016cd87b4cd47651e44bbecc}
+      \strng{authornamehash}{e36bbae0016cd87b4cd47651e44bbecc}
+      \strng{authorfullhash}{e36bbae0016cd87b4cd47651e44bbecc}
+      \strng{authorfullhashraw}{e36bbae0016cd87b4cd47651e44bbecc}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Oily, Dry and Normal Skin Types Dataset}
+      \verb{urlraw}
+      \verb https://www.kaggle.com/datasets/shakyadissanayake/oily-dry-and-normal-skin-types-dataset
+      \endverb
+      \verb{url}
+      \verb https://www.kaggle.com/datasets/shakyadissanayake/oily-dry-and-normal-skin-types-dataset
+      \endverb
+    \endentry
+    \entry{MediumMobileNetV3}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=975baf0ae00cfc98fb6c09483005986b}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Rishabh},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{975baf0ae00cfc98fb6c09483005986b}
+      \strng{fullhash}{975baf0ae00cfc98fb6c09483005986b}
+      \strng{fullhashraw}{975baf0ae00cfc98fb6c09483005986b}
+      \strng{bibnamehash}{975baf0ae00cfc98fb6c09483005986b}
+      \strng{authorbibnamehash}{975baf0ae00cfc98fb6c09483005986b}
+      \strng{authornamehash}{975baf0ae00cfc98fb6c09483005986b}
+      \strng{authorfullhash}{975baf0ae00cfc98fb6c09483005986b}
+      \strng{authorfullhashraw}{975baf0ae00cfc98fb6c09483005986b}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://medium.com/@RobuRishabh/understanding-and-implementing-mobilenetv3-422bd0bdfb5a}}
+      \field{note}{Accessed: 11 November 2026}
+      \field{title}{Understanding and Implementing MobileNetV3}
+    \endentry
+    \entry{KaggleSkinBurnDataset}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=a09e91bc5832e3695d219efcf189d69c}{%
+           family={{shubhambaid}},
+           familyi={s\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Kaggle}%
+      }
+      \strng{namehash}{a09e91bc5832e3695d219efcf189d69c}
+      \strng{fullhash}{a09e91bc5832e3695d219efcf189d69c}
+      \strng{fullhashraw}{a09e91bc5832e3695d219efcf189d69c}
+      \strng{bibnamehash}{a09e91bc5832e3695d219efcf189d69c}
+      \strng{authorbibnamehash}{a09e91bc5832e3695d219efcf189d69c}
+      \strng{authornamehash}{a09e91bc5832e3695d219efcf189d69c}
+      \strng{authorfullhash}{a09e91bc5832e3695d219efcf189d69c}
+      \strng{authorfullhashraw}{a09e91bc5832e3695d219efcf189d69c}
+      \field{sortinit}{n}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 17 October 2026}
+      \field{title}{Skin Burn Dataset}
+      \field{year}{n.d.}
+      \verb{urlraw}
+      \verb https://www.kaggle.com/datasets/shubhambaid/skin-burn-dataset
+      \endverb
+      \verb{url}
+      \verb https://www.kaggle.com/datasets/shubhambaid/skin-burn-dataset
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

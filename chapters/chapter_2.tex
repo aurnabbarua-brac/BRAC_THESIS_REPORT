@@ -1,104 +1,457 @@
+% --------------- new contents starts ------------
 \section{Introduction}
-Skin diseases are among the most common medical conditions worldwide and affect individuals of all ages. Early detection and continuous monitoring of skin conditions are essential for preventing complications and improving treatment outcomes. Recent advances in Artificial Intelligence (AI), particularly Deep Learning (DL), have significantly improved the automatic analysis of medical images. In dermatology, deep learning models have demonstrated remarkable performance in identifying skin diseases from digital images, often achieving results comparable to those of experienced clinicians.\\
-This chapter presents the theoretical background relevant to the proposed research. It discusses skin conditions and severity estimation, convolutional neural networks, transfer learning, explainable artificial intelligence, and Grad-CAM visualization. Finally, related studies and the research gap are presented to establish the motivation for the proposed framework.
+A lot of researches have already been done about the human skin diseases and skin types. Deep learning enables the researchers to create intelligence systems to identify and classify them. 
+This study mainly focuses on the Acne and Eczema as diseases and Burn, Oily and Dry as skin types.
 
-\section{Skin Conditions and Severity Estimation}
-Skin diseases represent a diverse group of medical conditions that affect the skin's appearance, structure, and function. They may result from infections, inflammation, allergies, burns, environmental exposure, or genetic factors. Accurate identification of these conditions is important because delayed or incorrect diagnosis may lead to disease progression and ineffective treatment.\\
+\section{Human Skin}
+Human skin consists of a stratified, cellular epidermis
+and an underlying dermis of connective tissue. The
+dermal-epidermal junction is undulating in section; ridges
+of the epidermis, known as rete ridges, project into the
+dermis. The junction provides mechanical support for the
+epidermis and acts as a partial barrier against exchange of
+cells and large molecules. Below the dermis is a fatty layer,
+the panniculus adiposus, usually designated as 'subcutaneous'. This is separated from the rest of the body by a
+vestigial layer of striated muscle, the panniculus carnosus. \cite{Human_skin}
+\newline Figure \ref{fig:human_skin_anatomy} presents the anatomy of human skin.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/human_skin_anatomy.jpg}
+    \caption{Anatomy of Human Skin
+    \href{https://konadermatologist.com/wp-content/uploads/2020/11/Depositphotos_41264419_s-2019.jpg}{[Source Link]}}
+    \label{fig:human_skin_anatomy}
+\end{figure}
 
-This research focuses on four skin condition categories:
+\section{Acne Disease}
+Acne is a very common, multifactorial, complex, and chronic disease of the pilosebaceous unit that affects
+approximately 85\% of adolescent patients and 3\% of adult patients. The roles of sebaceous glands,
+androgens, follicular epithelial cells, Propionibacterium acnes, immune mediators, environmental factors,
+and genetic factors are well known in acne pathogenesis. Although it is not a life-threatening disease,
+it is closely associated with low quality of life and psychological depression. Moreover, acne can also be
+associated with hypovitaminosis, or may present as a part of systemic syndromes such as: congenital
+adrenal hyperplasia; seborrhoea-acne-hirsutism-androgenetic alopecia syndrome; polycystic ovary
+syndrome; hyperandrogenaemia, insulin resistance, and acanthosis nigricans syndrome; Apert syndrome;
+synovitis-acne-pustulosis-hyperostosis-osteitis syndrome; pyogenic arthritis, pyoderma gangrenosum,
+and acne syndrome; metabolic syndromes; and Behçet's syndrome. These syndromes must be excluded in
+patients with severe and recalcitrant acne. \cite{Acne_disease}
+\newline Figure \ref{fig:acne_example} presents the clinical appearance of acne disease.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/acne_example.jpg}
+    \caption{Clinical Appearance of Acne
+    \href{https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuBoQRDnilUCCZh0jMLSks3YhZLUg0BuJidEvxkjAgdQ}{[Source Link]}}
+    \label{fig:acne_example}
+\end{figure}
+
+\section{Eczema Disease}
+Eczema is a common inflammatory, dry skin condition which can affect anyone from early infancy to old
+age. Another name for eczema is dermatitis - 'derma' means skin, and 'titis' means inflammation. Both terms
+are used interchangeably. Dry skin is a key feature of all types of eczema. Dry skin is itchy skin, and scratching sets
+off the itch-scratch cycle, triggering an inflammatory response and causing eczema flares. Atopic eczema is the most common
+and usually the most persistent form of eczema. In the UK it affects 1-2\% of adults and 15-20\% of schoolchildren, accounting for 30\%
+of dermatological consultations in general practice and 10-20\% of all referrals to dermatologists. Many children with atopic eczema improve
+as they get older, but they are usually left with dry and sensitive skin. Other children continue to have eczema as an adult, or eczema can return at any
+age, particularly after 60 years, due to physiological changes in ageing skin. There is no way to predict the natural course of atopic eczema.
+In other types of eczema and dermatitis, the skin barrier becomes faulty when the skin is inflamed (for example, in contact dermatitis,
+irritants will cause this inflammation).\cite{Eczema_disease}
+\newline Figure \ref{fig:eczema_example} presents the clinical appearance of eczema disease.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/eczema_example.jpg}
+    \caption{Clinical Appearance of Eczema
+    \href{https://smb.ibsrv.net/imageresizer/image/article_manager/1200x1200/1108/1234851/heroimage0.186835001730238066.jpg}{[Source Link]}}
+    \label{fig:eczema_example}
+\end{figure}
+
+\section{Burn Skin}
+Burns are injuries that occur when the skin or other tissues are damaged by contact with heat (scalds
+from liquids, grease or steam; contact burns; and fire, flash or flame), extreme cold, electricity, radiation or
+chemicals. The damage can vary from reddened skin (superficial) to blistering (partial-thickness) to deep
+damage (full-thickness) and depends on the:
 \begin{itemize}
-    \item Acne
-    \item Eczema
-    \item Burn
-    \item Normal Skin
+    \item temperature of the burning agent
+    \item amount of time the skin was exposed to the burning agent
+    \item type and location of the skin or tissues involved
+    \item extent and depth of skin surface/tissue injured
+    \item age of the person
+    \item pre-burn medical history
+    \item circumstances or complicating factors such as smoke inhalation and other traumatic injuries 
 \end{itemize}
+Burn injuries are several types: Thermal burn, Electrical burn, Radiation burn and Chemical burn. \cite{Burn_skin}
+\newline Figure \ref{fig:burn_example} presents the clinical appearance of burn skin.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/burn_example.jpg}
+    \caption{Clinical Appearance of Burn Skin
+    \href{https://smb.ibsrv.net/imageresizer/image/article_manager/1200x1200/1108/1234851/heroimage0.186835001730238066.jpg}{[Source Link]}}
+    \label{fig:burn_example}
+\end{figure}
 
-Each condition exhibits distinct visual characteristics. Acne is commonly characterized by pimples, papules, pustules, and inflammation. Eczema often appears as dry, itchy, inflamed patches with varying degrees of redness. Burn injuries present different levels of tissue damage depending on their severity, while normal skin includes healthy skin conditions with variations such as dry, normal, and oily skin.\\
-Beyond identifying the skin condition, estimating its severity provides additional clinical value. Severity assessment enables healthcare professionals and patients to monitor disease progression and evaluate treatment effectiveness over time. Instead of simply identifying the disease category, a severity-aware system offers more meaningful information for long-term patient management.
+\section{Dry Skin}
+Dry skin is very common. It can be caused by: \cite{Dry_skin}
+\begin{itemize}
+    \item Excessive bathing or showering, scrubbing the skin while washing
+or the use of harsh soaps.
+    \item Very hot, dry weather or central heating.
+    \item Decreased production of sebum as we get older (a protective oily
+substance in the skin). 
+\end{itemize}
+ 
+Figure \ref{fig:dry_skin_example} presents the clinical appearance of dry skin.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/dry_skin_example.jpg}
+    \caption{Clinical Appearance of Dry Skin
+    \href{https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXKfWkESWDWqvFnm-s6Bp9uXq5hUt-RQrR2PUVgueEu6ml1b_o8om48XQ&s=10}{[Source Link]}}
+    \label{fig:dry_skin_example}
+\end{figure}
 
-\section{Deep Learning for Medical Image Classification}
-Deep learning has become one of the most successful approaches for medical image analysis. Unlike traditional machine learning techniques that rely on manually engineered features, deep learning models automatically learn hierarchical feature representations directly from raw image data.\\
-Convolutional Neural Networks (CNNs) are particularly effective for image classification because they automatically learn low-level features such as edges and textures before extracting higher-level semantic information. Through multiple convolutional layers, pooling operations, and nonlinear activation functions, CNNs progressively identify complex visual patterns associated with different disease categories.\\
-Medical image classification using deep learning has been successfully applied in various healthcare domains, including radiology, pathology, ophthalmology, and dermatology. In skin image analysis, CNN-based models have shown promising performance in distinguishing multiple skin diseases using dermoscopic and clinical photographs.\\
-Despite these achievements, training deep neural networks from scratch generally requires very large annotated datasets and substantial computational resources. This limitation has encouraged researchers to adopt transfer learning techniques that leverage knowledge learned from large-scale image datasets.
+\section{Oily Skin}
+Oily skin is perceived by many to be a serious cosmetic and medical problem, and it often provokes much concern for people who have it. 
+The skin appears greasy and shiny, sometimes breaks-out (acne), and is often accompanied by large pores on the cheeks, nose, chin and forehead, 
+mainly on the cheeks and nose. Skin with large pores is sometimes referred to as “orange peel” skin, and tends to be prone to break-outs with blackheads 
+particularly common on the nose. People with oily facial skin tend to have trouble applying make-up, since the skin surface is greasy, and often is roughened 
+due to large pores. Make-up often does not apply evenly, and its wearability is diminished by oil break-through, and settling into the pores.\cite{Oily_skin}
+\newline Figure \ref{fig:oily_skin_example} presents the clinical appearance of oily skin.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/oily_skin_example.jpg}
+    \caption{Clinical Appearance of Oily Skin
+    \href{https://assets.unileversolutions.com/v1/136309769.png}{[Source Link]}}
+    \label{fig:oily_skin_example}
+\end{figure}
+
+\section{Convolutional Neural Networks (CNNs)}
+Convolutional Neural Networks (CNNs), are neural network architectures inspired by the human visual system, designed to process image data by capturing spatial relationships between pixels. It can -
+\begin{itemize}
+    \item learn hierarchical features from simple edges to complex objects
+    \item capture spatial patterns using convolution operations
+    \item detect objects regardless of their position in the image
+    \item reduce computation by focusing on local regions instead of the entire image
+\end{itemize}
+Key Components of CNN: Input Layer, Convolutional Layer, Activation Layer, Pooling Layer, Flattening, Fully Connected Layer, Output Layer. \cite{GeeksforGeeksCNN}
+\newline Figure \ref{fig:cnn_architecture} presents the architecture of Convolutional Neural Network.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/cnn_architecture.jpg}
+    \caption{Convolutional Neural Network
+    \href{https://media.geeksforgeeks.org/wp-content/uploads/20260217113409515144/working_of_cnn__.webp}{[Source Link]}}
+    \label{fig:cnn_architecture}
+\end{figure}
+
+\section{Mobilenet-v3-Small}
+MobileNetV3, a cutting-edge architecture for efficient deep learning models designed for mobile devices. It is the third generation of the MobileNet family.
+
+MobileNets are lightweight convolutional neural networks (CNNs) optimized for speed and accuracy. MobileNetV3 introduces new architecture improvements, such as platform-aware neural architecture search (NAS) and NetAdapt, to further enhance performance. \cite{MediumMobileNetV3}
+\newline Figure \ref{fig:mobilenetv3small_architecture} presents the architecture of mobilenet-v3-small.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/mobilenetv3small_architecture.jpg}
+    \caption{Architecture of MobileNet-v3-small
+    \href{https://www.frontiersin.org/files/Articles/1656731/xml-images/fpls-16-1656731-g003.webp}{[Source Link]}}
+    \label{fig:mobilenetv3small_architecture}
+\end{figure}
+
+% \section{EfficientNetB0}
+% EfficientNet is a family of convolutional neural networks (CNNs). The EfficientNetB0 network consists of - \cite{GeeksforGeeksEfficientNet}
+% \begin{itemize}
+%     \item Stem
+%     \begin{itemize}
+%         \item Initial layer with a standard convolution followed by a batch normalization and a ReLU6 activation.
+%         \item Convolution with 32 filters, kernel size 3x3, stride 2.
+%     \end{itemize}
+%     \item Body
+%     \begin{itemize}
+%         \item Consists of a series of MBConv blocks with different configurations.
+%         \item Each block includes depthwise separable convolutions and squeeze-and-excitation layers.
+%     \end{itemize}
+%     \item Head
+%     \begin{itemize}
+%         \item Includes a final convolutional block, followed by a global average pooling layer.
+%         \item A fully connected layer with a softmax activation function for classification.
+%     \end{itemize}
+% \end{itemize} 
+% \begin{figure}[htbp]
+%     \centering
+%     \includegraphics[width=0.5\textwidth]{images/efficientnet_architecture.jpg}
+%     \caption{Architecture of EfficientNetB0
+%     \href{https://www.researchgate.net/publication/346296594/figure/fig8/AS:1083889460219959@1635430793528/The-EfficientNetB0-network-architecture.jpg}{[Source Link]}}
+%     \label{fig:efficientNetB0_architecture}
+% \end{figure}
+
+% \section{MobileNetV2}
+% MobileNet V2 is an efficient convolutional neural network architecture designed for mobile and embedded vision applications.
+% MobileNet V2 follows a streamlined architecture built around inverted residual blocks, which serve as the core building units of the network. \cite{GeeksforGeeksMobileNetV2}
+% \begin{itemize}
+%     \item Initial Convolution Layer: A standard convolution layer with 32 filters and a stride of 2.
+%     \item Series of Inverted Residual Blocks: The network contains several stages, each with a specific number of inverted residual blocks. The expansion factors, output channels, and strides vary across stages to manage the computational complexity and receptive field.
+%     \item Final Convolution Layer: A 1x1 convolution layer with 1280 filters, followed by a global average pooling layer.
+%     \item Fully Connected Layer: A fully connected layer with softmax activation for classification tasks.
+% \end{itemize} 
+% \begin{figure}[htbp]
+%     \centering
+%     \includegraphics[width=0.5\textwidth]{images/mobilenetv2_architecture.jpg}
+%     \caption{Architecture of MobileNetV2
+%     \href{https://www.researchgate.net/publication/391635212/figure/fig3/AS:11431281448377469@1747794141553/Overview-of-MobileNet-V2-architecture.png}{[Source Link]}}
+%     \label{fig:mobilenetv2_architecture}
+% \end{figure}
+
+% \section{ResNet50}
+% ResNet50 is a deep convolutional neural network (CNN) architecture that was developed by Microsoft Research in 2015. It is a variant of the popular ResNet architecture, which stands for “Residual Network.” The “50” in the name refers to the number of layers in the network, which is 50 layers deep.
+% The architecture of ResNet50 is divided into four main parts: \cite{MediumResNet50}
+% \begin{itemize}
+%     \item The convolutional layers: are responsible for extracting features from the input image
+%     \item The identity block: responsible for processing and transforming these features
+%     \item The convolutional block: responsible for processing and transforming these features
+%     \item The fully connected layers: are used to make the final classification
+% \end{itemize} 
+% \begin{figure}[htbp]
+%     \centering
+%     \includegraphics[width=0.5\textwidth]{images/resnet50_architecture.jpg}
+%     \caption{Architecture of ResNet50
+%     \href{https://miro.medium.com/v2/resize:fit:1100/format:webp/1*VM94wVftxP7wkiKo4BjfLA.png}{[Source Link]}}
+%     \label{fig:resnet50_architecture}
+% \end{figure}
 
 \section{Transfer Learning}
-Transfer learning is a deep learning technique in which knowledge acquired from one task is transferred to another related task. Instead of training a convolutional neural network from scratch, a model pre-trained on a large dataset such as ImageNet is adapted to solve a new classification problem.\\
-Pre-trained models have already learned general visual features including edges, textures, shapes, and object structures. These learned representations can be reused for medical image classification, reducing training time and improving model performance, particularly when the available medical dataset is relatively small.\\
-
-In this research, three transfer learning architectures were investigated:
+Transfer learning is a technique where a model trained on one task is reused for a related task, especially when the new task has limited data. This helps in the following ways: \cite{GeeksforGeeksTransferLearning}
 \begin{itemize}
-    \item EfficientNetB0
-    \item MobileNetV2
-    \item ResNet50
+    \item Uses learned features from the first task
+    \item Reduces training time for the new task
+    \item Improves accuracy with less data
+    \item Uses general features that work across tasks
 \end{itemize}
+Figure \ref{fig:transfer_learning} presents the architecture of transfer learning.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/transfer_learning.jpg}
+    \caption{Transfer Learning
+    \href{https://media.geeksforgeeks.org/wp-content/uploads/20251001162116581880/task_a.webp}{[Source Link]}}
+    \label{fig:transfer_learning}
+\end{figure}
 
-Each model was initialized using ImageNet pre-trained weights, after which a custom classification head was added. During training, transfer learning enabled the models to adapt their learned visual representations to skin condition classification while reducing computational requirements.\\
-Transfer learning has become one of the most widely adopted approaches in medical image analysis because it improves convergence speed, reduces overfitting, and achieves competitive performance even with limited annotated datasets.
+\section{LIME (Local Interpretable Model-agnostic Explanations)}
+LIME (Local Interpretable Model-agnostic Explanations) is an Explainable AI (XAI) technique which helps explain a given AI model's decision-making process. LIME works as follows - \cite{GeeksforGeeksLIME}
 
-\section{Explainable Artificial Intelligence (XAI)}
-Although deep learning models often achieve high classification accuracy, they are frequently criticized for functioning as "black-box" systems because their decision-making processes are difficult to interpret. In medical applications, explainability is particularly important because clinicians require evidence supporting automated predictions before trusting AI-assisted diagnostic systems.\\
-Explainable Artificial Intelligence (XAI) refers to a collection of techniques designed to make artificial intelligence models more transparent and understandable. XAI enables users to identify which image regions or features contributed most significantly to a model's prediction.\\
+\begin{enumerate}
+    \item \textbf{Sampling and obtaining a surrogate dataset}: LIME provides locally faithful explanations around the vicinity of the instance being explained. By default, it produces 5000 samples(see the num\_samples variable) of the feature vector following the normal distribution. Then it obtains the target variable for these 5000 samples using the prediction model, whose decisions it's trying to explain.
+    \item \textbf{Feature Selection from the surrogate dataset}: After obtaining the surrogate dataset, it weighs each row according to how close they are to the original sample/observation. Then it uses a feature selection technique like Lasso to obtain the top important features.
 
-In healthcare, explainability provides several important benefits:
-\begin{itemize}
-    \item Improves clinician confidence in AI-assisted diagnosis.
-    \item Enhances transparency of automated decision-making.
-    \item Facilitates error analysis and model debugging.
-    \item Supports regulatory and ethical requirements for trustworthy artificial intelligence.
-\end{itemize}
-
-Integrating explainability into medical image classification improves the practical usefulness of deep learning systems by enabling healthcare professionals to verify that predictions are based on clinically meaningful image features rather than irrelevant background information.
-
-\section{Gradient-weighted Class Activation Mapping (Grad-CAM)}
-Gradient-weighted Class Activation Mapping (Grad-CAM) is one of the most widely used explainability techniques for convolutional neural networks. Grad-CAM generates a visual heatmap highlighting the regions of an input image that contribute most strongly to a specific class prediction.\\
-Unlike traditional visualization methods, Grad-CAM utilizes the gradients flowing into the final convolutional layer to estimate the importance of different spatial locations. The resulting heatmap is then superimposed on the original image, allowing users to observe where the model focused when making its prediction.\\
-In dermatological image analysis, Grad-CAM helps verify whether the model is attending to clinically relevant lesion regions instead of unrelated background areas. This improves the interpretability of the classification system and increases confidence in its predictions.\\
-In the proposed framework, Grad-CAM is employed after classification to visualize the regions responsible for the predicted skin condition and severity level. These visual explanations assist both researchers and healthcare professionals in understanding the behavior of the trained deep learning models.
+\end{enumerate}
+Figure \ref{fig:lime_example} presents the example of LIME visualization.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.8\textwidth]{images/lime_example.jpg}
+    \caption{Example of LIME Visualization
+    \href{https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-H7sEgWtm3D-qdE_37LWIGewb_8budRDZc69tQQdSxGs00eAoBdysytI&s=10}{[Source Link]}}
+    \label{fig:lime_example}
+\end{figure}
+% \section{Grad-CAM}
+% Grad CAM stands for Gradient-weighted Class Activation Map. They are used to generate heatmaps which highlights the important region of the image that contribute the way a model performs as it does.
+% For example: In an image classification model, it highlights the important region of the image that contribute the model prediction of a certain class (say lion). It will be more clear once we code it out. \cite{MediumGradCAM}
+% \begin{figure}[htbp]
+%     \centering
+%     \includegraphics[width=0.5\textwidth]{images/gradcam_example.jpg}
+%     \caption{Example of Grad-CAM 
+%     \href{https://miro.medium.com/v2/resize:fit:1100/format:webp/1*cpOPZNs_ASNbeKY78XFc5w.png}{[Source Link]}}
+%     \label{fig:gradcam_example}
+% \end{figure}
 
 \section{Related Work}
-Recent advances in deep learning have significantly improved the automatic classification of skin diseases from clinical and dermoscopic images. Researchers have explored various convolutional neural network (CNN) architectures, transfer learning techniques, and Explainable Artificial Intelligence (XAI) methods to improve diagnostic accuracy while increasing the transparency of deep learning models.\\
-Liu et al.\cite{Liu2020} developed a deep learning system for the differential diagnosis of skin diseases using clinical images. Their study demonstrated that deep learning models can achieve dermatologist-level performance in recognizing multiple skin diseases, highlighting the potential of artificial intelligence as a clinical decision support tool. However, the proposed system primarily focused on disease classification and did not estimate the severity of skin conditions.\\
-Srinivasu et al.\cite{Srinivasu2021} proposed a skin disease classification framework using MobileNetV2 combined with Long Short-Term Memory (LSTM) networks. Their transfer learning approach achieved promising classification performance while reducing computational complexity. Nevertheless, the proposed framework concentrated solely on disease identification without providing information regarding severity levels.\\
-Goceri\cite{Goceri2021} reviewed the application of deep learning and mobile technologies in dermatology, emphasizing the growing importance of artificial intelligence in supporting dermatologists through automated diagnosis and remote healthcare services. The study highlighted the potential of mobile-based skin disease detection systems while identifying the need for more reliable and interpretable AI models.\\
-Barbieri et al.\cite{Barbieri2022} proposed an artificial intelligence framework for leprosy diagnosis using skin lesion images together with demographic and clinical information. Their work demonstrated the effectiveness of combining image analysis with additional patient information to improve diagnostic performance. However, the framework was designed specifically for leprosy and did not address generalized skin condition severity estimation.\\
-Inthiyaz et al.\cite{Inthiyaz2023} developed a deep learning-based skin disease detection framework using convolutional neural networks. Their research achieved encouraging classification performance for multiple skin diseases and demonstrated the effectiveness of transfer learning in dermatological image analysis. Similar to many previous studies, the research primarily concentrated on disease classification.\\
-Surasinghe et al.\cite{Surasinghe2023} introduced an EfficientNet-B3-based framework integrated with Grad-CAM for detecting Neglected Tropical Skin Diseases. Their model achieved approximately 91.53\% classification accuracy while providing visual explanations that highlighted clinically relevant lesion regions. The incorporation of Grad-CAM improved model transparency; however, the study focused only on disease classification rather than severity estimation.\\
-Badhon et al.\cite{Badhon2024} proposed an explainable skin disease classification framework using transfer learning and Grad-CAM visualization. The study evaluated VGG16 and VGG19 models with extensive data augmentation and achieved high classification accuracy on a balanced dataset. The Grad-CAM visualizations enhanced the interpretability of the model predictions. Despite these contributions, the framework did not estimate the severity levels of skin conditions.
-\begin{table}[htbp]
-\centering
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{|l|c|c|c|c|}
-\hline
-\textbf{Study} & \textbf{Transfer} & \textbf{Explainable} & \textbf{Severity} & \textbf{Multiple} \\
- & \textbf{Learning} & \textbf{AI (Grad-CAM/XAI)} & \textbf{Estimation} & \textbf{Models Evaluated} \\
-\hline
-Liu et al. (2020)~\cite{Liu2020} & $\checkmark$ & $\times$ & $\times$ & $\times$ \\
-\hline
-Srinivasu et al. (2021)~\cite{Srinivasu2021} & $\checkmark$ & $\times$ & $\times$ & $\times$ \\
-\hline
-Surasinghe et al. (2023)~\cite{Surasinghe2023} & $\checkmark$ & $\checkmark$ & $\times$ & $\times$ \\
-\hline
-Badhon et al. (2024)~\cite{Badhon2024} & $\checkmark$ & $\checkmark$ & $\times$ & $\checkmark$ \\
-\hline
-\textbf{Proposed Framework} & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
-\hline
-\end{tabular}%
-}
-\caption{Comparative Analysis of Related Studies and the Proposed Framework}
-\label{tab:comparative_analysis}
+Maher et al. \cite{Alrahhal2025GCViT} presents an interpretable deep learning
+framework for multi-class classification of eczema and related
+dermatological conditions using a Global Context Vision
+Transformer (GCViT) integrated with Gradient-weighted Class
+Activation Mapping (Grad-CAM).The model
+achieved an average classification accuracy of 98.66\%, recall of
+82.22\%, and AUC of 0.9076, outperforming conventional CNN based architectures. 
+\\
+Mohan et al. \cite{Mohan2024SkinDisease} presents that, Transfer learning with ImageNet1k weights
+on the skin disease dataset contributes to a high test accuracy
+of 96.48\% and an F1-Score of 0.9727 using DinoV2, which is
+almost a 10\% improvement over this data's current benchmark
+results. The performance of DinoV2 was also compared for the
+HAM10000 and Dermnet datasets to test the model's robustness,
+and the trained model overcomes the benchmark results by a
+slight margin in test accuracy and in F1-Score on the 23 and
+7 class datasets. 
+\\
+Chelliah et al. \cite{Chelliah2024ExplainableSkin} proposed a novel approach incorporating Explainable AI  to improve both the interpretability and performance of
+skin disease classification. The
+experimental results show that XceptionNet achieves superior
+accuracy with 82.2\% compared to ResNet50 provided a better
+accuracy score of 78.2\%. To enhance interpretability, Local
+Interpretable Model-agnostic Explanations (LIME) are
+incorporated as visual aids, which highlight the regions of the
+image that contribute most to the model's predictions, making the
+predictions more comprehensible than using Black-box deep
+learning. 
+\\
+Abbas et al. \cite{Abbas2025SkinPrediction} proposes a deep learning (DL) model utilizing
+transfer learning (TL) to quickly identify skin diseases like chickenpox, measles, and monkeypox. A
+pre-trained VGG16 is used for transfer learning. The experimental results performed on the dataset demonstrate that the VGG16 model
+can identify and predict skin diseases with 93.29\% testing accuracy.
+\newline Table \ref{tab:summary_related_work} presents the summary of the related work. 
+\begin{table}[!t]
+    \centering
+    \caption{Summary of the Related Work}
+    \label{tab:summary_related_work}
+
+    \renewcommand{\arraystretch}{1.5}
+    \setlength{\tabcolsep}{5pt}
+    \begin{tabularx}{\textwidth}{|c|c|X|X|X|X|}
+        \hline
+        \textbf{Author(s)} &
+        \textbf{Year} &
+        \textbf{Domain} &
+        \textbf{Model Type} &
+        \textbf{XAI Method} &        
+        \textbf{Limitation} \\
+        \hline
+        Maher et al. \cite{Alrahhal2025GCViT} & 2025 & Eczema and Related Dermatoses & GCViT & Grad-CAM & Only indentify diseases, not identify the severity levels and other skin conditions \\
+        \hline
+        Mohan et al. \cite{Mohan2024SkinDisease} & 2024 & 31 types of skin diseases & Vision Transformers, Swin Transformers and DivoV2 & GradCAM and SHAP & Only indentify diseases, not identify the severity levels and other skin conditions \\
+        \hline
+        Chelliah et al. \cite{Chelliah2024ExplainableSkin} & 2024 & 7 types of skin diseases & XceptionNet and ResNet50 & LIME & Only indentify diseases, not identify the severity levels and other skin conditions \\
+        \hline
+        Abbas et al. \cite{Abbas2025SkinPrediction} & 2025 & chickenpox, measles, and monkeypox & VGG16 & LRP & Only indentify diseases, not identify the severity levels and other skin conditions \\
+        \hline
+    \end{tabularx}
+    % \begin{tabularx}{|c|c|X|c|c|X|}
+    %     \hline
+    %     \textbf{Author(s)} &
+    %     \textbf{Year} &
+    %     \textbf{Domain} &
+    %     \textbf{Model Type} &
+    %     \textbf{XAI Method} &        
+    %     \textbf{Limitation} \\
+    %     \hline
+    %     Maher et al. \cite{Alrahhal2025GCViT} & 2025 & Eczema and Related Dermatoses & GCViT & Grad-CAM & Only indentify diseases, not identify the severity levels and other skin conditions \\
+    %     \hline
+    %     Mohan et al. \cite{Mohan2024SkinDisease} & 2024 & 31 types of skin diseases & Vision Transformers, Swin Transformers and DivoV2 & GradCAM and SHAP & Only indentify diseases, not identify the severity levels and other skin conditions \\
+    %     \hline
+    %     Chelliah et al. \cite{Chelliah2024ExplainableSkin} & 2024 & 7 types of skin diseases & XceptionNet and ResNet50 & LIME & Only indentify diseases, not identify the severity levels and other skin conditions \\
+    %     \hline
+    %     Abbas et al. \cite{Abbas2025SkinPrediction} & 2025 & chickenpox, measles, and monkeypox & VGG16 & LRP & Only indentify diseases, not identify the severity levels and other skin conditions \\
+    %     \hline
+    % \end{tabularx}
+    
+    
 \end{table}
 
-Table \ref{tab:comparative_analysis} summarizes the key characteristics of the reviewed studies and compares them with the proposed framework. Most existing studies employ transfer learning for skin disease classification, and some integrate Explainable Artificial Intelligence techniques such as Grad-CAM to improve model interpretability. However, the majority of these approaches focus only on disease classification and do not estimate the severity of skin conditions. Furthermore, only a limited number of studies compare multiple transfer learning architectures under identical experimental settings. The proposed framework addresses these limitations by integrating transfer learning, severity estimation, Grad-CAM-based explainability, and comparative evaluation of multiple deep learning models within a unified system.\\
-Overall, existing studies demonstrate that transfer learning significantly improves skin disease classification performance and that explainability techniques such as Grad-CAM enhance model transparency. However, most previous research has concentrated on identifying disease categories rather than simultaneously estimating disease severity within an explainable deep learning framework.
-
 \section{Research Gap}
-A review of the existing literature reveals several important research gaps.\\
-First, most existing deep learning studies focus primarily on identifying the type of skin disease. Although these approaches achieve high classification accuracy, they generally provide only the predicted disease category and do not estimate the severity of the detected condition. Consequently, users and healthcare professionals receive limited information regarding the progression or current stage of the skin condition.\\
-Second, many existing explainable AI studies integrate Grad-CAM or similar visualization techniques to improve model interpretability. While these methods successfully highlight the image regions responsible for model predictions, they are generally applied only to disease classification tasks and not to severity estimation.\\
-Third, relatively few studies evaluate multiple transfer learning architectures under identical experimental settings. As a result, selecting the most suitable model for balancing classification performance and computational efficiency remains challenging.\\
-Finally, existing research rarely considers the practical application of severity estimation for long-term treatment monitoring. A system capable of predicting both the skin condition and its severity could assist users and healthcare professionals in observing whether a condition is improving, remaining stable, or worsening over time.\\
-To address these limitations, this research proposes an explainable transfer learning-based framework that simultaneously classifies multiple skin conditions and estimates their corresponding severity or condition levels. Three state-of-the-art transfer learning models—EfficientNetB0, MobileNetV2, and ResNet50—are comparatively evaluated using a common experimental framework. Furthermore, Grad-CAM visualization is integrated to improve the transparency of model predictions. The proposed framework aims to provide more informative decision support by combining classification, severity estimation, and explainability within a unified system.
+The existing research can classify different kinds of skin diseases. But no research was done to identify the severity levels of the skin diseases. Besides, there is no framework that can identify if the skin is burnt or the skin is oily or dry in a single framework.
 
 \section{Chapter Summary}
-This chapter presented the theoretical background necessary for understanding the proposed research. It discussed skin conditions and severity estimation, deep learning for medical image classification, transfer learning, Explainable Artificial Intelligence, and Grad-CAM visualization. These concepts provide the foundation for the proposed explainable transfer learning framework developed in this study. The related work and research gap will further establish the motivation for the proposed methodology. The next chapter describes the research methodology, including dataset preparation, model development, training procedures, explainability, and performance evaluation.
+This chapter presented all the necessary concepts to understand the proposed framework. 
+% --------------- new contents ends ---------------
+
+
+% \section{Introduction}
+% Skin diseases are among the most common medical conditions worldwide and affect individuals of all ages. Early detection and continuous monitoring of skin conditions are essential for preventing complications and improving treatment outcomes. Recent advances in Artificial Intelligence (AI), particularly Deep Learning (DL), have significantly improved the automatic analysis of medical images. In dermatology, deep learning models have demonstrated remarkable performance in identifying skin diseases from digital images, often achieving results comparable to those of experienced clinicians.\\
+% This chapter presents the theoretical background relevant to the proposed research. It discusses skin conditions and severity estimation, convolutional neural networks, transfer learning, explainable artificial intelligence, and Grad-CAM visualization. Finally, related studies and the research gap are presented to establish the motivation for the proposed framework.
+
+% \section{Skin Conditions and Severity Estimation}
+% Skin diseases represent a diverse group of medical conditions that affect the skin's appearance, structure, and function. They may result from infections, inflammation, allergies, burns, environmental exposure, or genetic factors. Accurate identification of these conditions is important because delayed or incorrect diagnosis may lead to disease progression and ineffective treatment.\\
+
+% This research focuses on four skin condition categories:
+% \begin{itemize}
+%     \item Acne
+%     \item Eczema
+%     \item Burn
+%     \item Normal Skin
+% \end{itemize}
+
+% Each condition exhibits distinct visual characteristics. Acne is commonly characterized by pimples, papules, pustules, and inflammation. Eczema often appears as dry, itchy, inflamed patches with varying degrees of redness. Burn injuries present different levels of tissue damage depending on their severity, while normal skin includes healthy skin conditions with variations such as dry, normal, and oily skin.\\
+% Beyond identifying the skin condition, estimating its severity provides additional clinical value. Severity assessment enables healthcare professionals and patients to monitor disease progression and evaluate treatment effectiveness over time. Instead of simply identifying the disease category, a severity-aware system offers more meaningful information for long-term patient management.
+
+% \section{Deep Learning for Medical Image Classification}
+% Deep learning has become one of the most successful approaches for medical image analysis. Unlike traditional machine learning techniques that rely on manually engineered features, deep learning models automatically learn hierarchical feature representations directly from raw image data.\\
+% Convolutional Neural Networks (CNNs) are particularly effective for image classification because they automatically learn low-level features such as edges and textures before extracting higher-level semantic information. Through multiple convolutional layers, pooling operations, and nonlinear activation functions, CNNs progressively identify complex visual patterns associated with different disease categories.\\
+% Medical image classification using deep learning has been successfully applied in various healthcare domains, including radiology, pathology, ophthalmology, and dermatology. In skin image analysis, CNN-based models have shown promising performance in distinguishing multiple skin diseases using dermoscopic and clinical photographs.\\
+% Despite these achievements, training deep neural networks from scratch generally requires very large annotated datasets and substantial computational resources. This limitation has encouraged researchers to adopt transfer learning techniques that leverage knowledge learned from large-scale image datasets.
+
+% \section{Transfer Learning}
+% Transfer learning is a deep learning technique in which knowledge acquired from one task is transferred to another related task. 
+% Instead of training a convolutional neural network from scratch, a model pre-trained on a large dataset such as ImageNet is adapted 
+% to solve a new classification problem. \\
+% Pre-trained models have already learned general visual features including edges, textures, shapes, and object structures. These learned 
+% representations can be reused for medical image classification, reducing training time and improving model performance, particularly when 
+% the available medical dataset is relatively small.\\
+
+% In this research, three transfer learning architectures were investigated:
+% \begin{itemize}
+%     \item EfficientNetB0
+%     \item MobileNetV2
+%     \item ResNet50
+% \end{itemize}
+
+% Each model was initialized using ImageNet pre-trained weights, after which a custom classification head was added. During training, transfer learning enabled the models to adapt their learned visual representations to skin condition classification while reducing computational requirements.\\
+% Transfer learning has become one of the most widely adopted approaches in medical image analysis because it improves convergence speed, reduces overfitting, and achieves competitive performance even with limited annotated datasets.
+
+% \section{Explainable Artificial Intelligence (XAI)}
+% Although deep learning models often achieve high classification accuracy, they are frequently criticized for functioning as "black-box" systems because their decision-making processes are difficult to interpret. In medical applications, explainability is particularly important because clinicians require evidence supporting automated predictions before trusting AI-assisted diagnostic systems.\\
+% Explainable Artificial Intelligence (XAI) refers to a collection of techniques designed to make artificial intelligence models more transparent and understandable. XAI enables users to identify which image regions or features contributed most significantly to a model's prediction.\\
+
+% In healthcare, explainability provides several important benefits:
+% \begin{itemize}
+%     \item Improves clinician confidence in AI-assisted diagnosis.
+%     \item Enhances transparency of automated decision-making.
+%     \item Facilitates error analysis and model debugging.
+%     \item Supports regulatory and ethical requirements for trustworthy artificial intelligence.
+% \end{itemize}
+
+% Integrating explainability into medical image classification improves the practical usefulness of deep learning systems by enabling healthcare professionals to verify that predictions are based on clinically meaningful image features rather than irrelevant background information.
+
+% \section{Gradient-weighted Class Activation Mapping (Grad-CAM)}
+% Gradient-weighted Class Activation Mapping (Grad-CAM) is one of the most widely used explainability techniques for convolutional neural networks. Grad-CAM generates a visual heatmap highlighting the regions of an input image that contribute most strongly to a specific class prediction.\\
+% Unlike traditional visualization methods, Grad-CAM utilizes the gradients flowing into the final convolutional layer to estimate the importance of different spatial locations. The resulting heatmap is then superimposed on the original image, allowing users to observe where the model focused when making its prediction.\\
+% In dermatological image analysis, Grad-CAM helps verify whether the model is attending to clinically relevant lesion regions instead of unrelated background areas. This improves the interpretability of the classification system and increases confidence in its predictions.\\
+% In the proposed framework, Grad-CAM is employed after classification to visualize the regions responsible for the predicted skin condition and severity level. These visual explanations assist both researchers and healthcare professionals in understanding the behavior of the trained deep learning models.
+
+% \section{Related Work}
+% Recent advances in deep learning have significantly improved the automatic classification of skin diseases from clinical and dermoscopic images. Researchers have explored various convolutional neural network (CNN) architectures, transfer learning techniques, and Explainable Artificial Intelligence (XAI) methods to improve diagnostic accuracy while increasing the transparency of deep learning models.\\
+% Liu et al.\cite{Liu2020} developed a deep learning system for the differential diagnosis of skin diseases using clinical images. Their study demonstrated that deep learning models can achieve dermatologist-level performance in recognizing multiple skin diseases, highlighting the potential of artificial intelligence as a clinical decision support tool. However, the proposed system primarily focused on disease classification and did not estimate the severity of skin conditions.\\
+% Srinivasu et al.\cite{Srinivasu2021} proposed a skin disease classification framework using MobileNetV2 combined with Long Short-Term Memory (LSTM) networks. Their transfer learning approach achieved promising classification performance while reducing computational complexity. Nevertheless, the proposed framework concentrated solely on disease identification without providing information regarding severity levels.\\
+% Goceri\cite{Goceri2021} reviewed the application of deep learning and mobile technologies in dermatology, emphasizing the growing importance of artificial intelligence in supporting dermatologists through automated diagnosis and remote healthcare services. The study highlighted the potential of mobile-based skin disease detection systems while identifying the need for more reliable and interpretable AI models.\\
+% Barbieri et al.\cite{Barbieri2022} proposed an artificial intelligence framework for leprosy diagnosis using skin lesion images together with demographic and clinical information. Their work demonstrated the effectiveness of combining image analysis with additional patient information to improve diagnostic performance. However, the framework was designed specifically for leprosy and did not address generalized skin condition severity estimation.\\
+% Inthiyaz et al.\cite{Inthiyaz2023} developed a deep learning-based skin disease detection framework using convolutional neural networks. Their research achieved encouraging classification performance for multiple skin diseases and demonstrated the effectiveness of transfer learning in dermatological image analysis. Similar to many previous studies, the research primarily concentrated on disease classification.\\
+% Surasinghe et al.\cite{Surasinghe2023} introduced an EfficientNet-B3-based framework integrated with Grad-CAM for detecting Neglected Tropical Skin Diseases. Their model achieved approximately 91.53\% classification accuracy while providing visual explanations that highlighted clinically relevant lesion regions. The incorporation of Grad-CAM improved model transparency; however, the study focused only on disease classification rather than severity estimation.\\
+% Badhon et al.\cite{Badhon2024} proposed an explainable skin disease classification framework using transfer learning and Grad-CAM visualization. The study evaluated VGG16 and VGG19 models with extensive data augmentation and achieved high classification accuracy on a balanced dataset. The Grad-CAM visualizations enhanced the interpretability of the model predictions. Despite these contributions, the framework did not estimate the severity levels of skin conditions.
+% \begin{table}[htbp]
+% \centering
+% \resizebox{\textwidth}{!}{%
+% \begin{tabular}{|l|c|c|c|c|}
+% \hline
+% \textbf{Study} & \textbf{Transfer} & \textbf{Explainable} & \textbf{Severity} & \textbf{Multiple} \\
+%  & \textbf{Learning} & \textbf{AI (Grad-CAM/XAI)} & \textbf{Estimation} & \textbf{Models Evaluated} \\
+% \hline
+% Liu et al. (2020)~\cite{Liu2020} & $\checkmark$ & $\times$ & $\times$ & $\times$ \\
+% \hline
+% Srinivasu et al. (2021)~\cite{Srinivasu2021} & $\checkmark$ & $\times$ & $\times$ & $\times$ \\
+% \hline
+% Surasinghe et al. (2023)~\cite{Surasinghe2023} & $\checkmark$ & $\checkmark$ & $\times$ & $\times$ \\
+% \hline
+% Badhon et al. (2024)~\cite{Badhon2024} & $\checkmark$ & $\checkmark$ & $\times$ & $\checkmark$ \\
+% \hline
+% \textbf{Proposed Framework} & $\checkmark$ & $\checkmark$ & $\checkmark$ & $\checkmark$ \\
+% \hline
+% \end{tabular}%
+% }
+% \caption{Comparative Analysis of Related Studies and the Proposed Framework}
+% \label{tab:comparative_analysis}
+% \end{table}
+
+% Table \ref{tab:comparative_analysis} summarizes the key characteristics of the reviewed studies and compares them with the proposed framework. Most existing studies employ transfer learning for skin disease classification, and some integrate Explainable Artificial Intelligence techniques such as Grad-CAM to improve model interpretability. However, the majority of these approaches focus only on disease classification and do not estimate the severity of skin conditions. Furthermore, only a limited number of studies compare multiple transfer learning architectures under identical experimental settings. The proposed framework addresses these limitations by integrating transfer learning, severity estimation, Grad-CAM-based explainability, and comparative evaluation of multiple deep learning models within a unified system.\\
+% Overall, existing studies demonstrate that transfer learning significantly improves skin disease classification performance and that explainability techniques such as Grad-CAM enhance model transparency. However, most previous research has concentrated on identifying disease categories rather than simultaneously estimating disease severity within an explainable deep learning framework.
+
+% \section{Research Gap}
+% A review of the existing literature reveals several important research gaps.\\
+% First, most existing deep learning studies focus primarily on identifying the type of skin disease. Although these approaches achieve high classification accuracy, they generally provide only the predicted disease category and do not estimate the severity of the detected condition. Consequently, users and healthcare professionals receive limited information regarding the progression or current stage of the skin condition.\\
+% Second, many existing explainable AI studies integrate Grad-CAM or similar visualization techniques to improve model interpretability. While these methods successfully highlight the image regions responsible for model predictions, they are generally applied only to disease classification tasks and not to severity estimation.\\
+% Third, relatively few studies evaluate multiple transfer learning architectures under identical experimental settings. As a result, selecting the most suitable model for balancing classification performance and computational efficiency remains challenging.\\
+% Finally, existing research rarely considers the practical application of severity estimation for long-term treatment monitoring. A system capable of predicting both the skin condition and its severity could assist users and healthcare professionals in observing whether a condition is improving, remaining stable, or worsening over time.\\
+% To address these limitations, this research proposes an explainable transfer learning-based framework that simultaneously classifies multiple skin conditions and estimates their corresponding severity or condition levels. Three state-of-the-art transfer learning models—EfficientNetB0, MobileNetV2, and ResNet50—are comparatively evaluated using a common experimental framework. Furthermore, Grad-CAM visualization is integrated to improve the transparency of model predictions. The proposed framework aims to provide more informative decision support by combining classification, severity estimation, and explainability within a unified system.
+
+% \section{Chapter Summary}
+% This chapter presented the theoretical background necessary for understanding the proposed research. It discussed skin conditions and severity estimation, deep learning for medical image classification, transfer learning, Explainable Artificial Intelligence, and Grad-CAM visualization. These concepts provide the foundation for the proposed explainable transfer learning framework developed in this study. The related work and research gap will further establish the motivation for the proposed methodology. The next chapter describes the research methodology, including dataset preparation, model development, training procedures, explainability, and performance evaluation.
