@@ -1,0 +1,1459 @@
+% \section{Introduction}
+% This chapter presents the results of the framework in detail.
+
+\section{Training and Validation Performance}
+\subsection{MobileNetV3Small Model}
+During training time, total epoch was 17 and best epoch was 11.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_mobilenetv3small} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 93.63\% and validation accuracy is 93.15\%. 
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3small/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of MobileNetV3Small Model}
+\label{fig:training_validation_accuracy_curve_mobilenetv3small}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_mobilenetv3small} represents the precision curves of training and validation with respect to the number of epochs. 
+The best checkpoint training precision is 83.92\% and validation precision is 75\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3small/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of MobileNetV3Small Model}
+\label{fig:training_validation_precision_curve_mobilenetv3small}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_mobilenetv3small} represents the recall curves of training and validation with respect to the number of epochs. The 
+best checkpoint training recall is 29.16\% and validation recall is 26.67\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3small/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of MobileNetV3Small Model}
+\label{fig:training_validation_recall_curve_mobilenetv3small}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_mobilenetv3small} represents the AUC curves of training and validation with respect to the number of epochs. The best 
+checkpoint training auc is 95.79\% and validation auc is 93.87\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3small/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of MobileNetV3Small Model}
+\label{fig:training_validation_auc_curve_mobilenetv3small}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_mobilenetv3small} represents the loss curves of training and validation with respect to the number of epochs. It shows 
+the total hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.2836, 
+focal loss is 0.0133, contrastive loss is 2.2807, and label smoothing loss is 0.2309. The best checkpoint validation hybrid loss is 0.4161, focal loss is 0.0166, 
+contrastive loss is 3.5597, and label smoothing loss is 0.2424.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3small/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of MobileNetV3Small Model}
+\label{fig:training_validation_loss_curve_mobilenetv3small}
+\end{figure}
+
+\subsection{MobileNetV3Large Model}
+During training time, total epoch was 15 and best epoch was 9.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_mobilenetv3large} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 94.45\% and validation accuracy is 93.25\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3large/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of MobileNetV3Large Model}
+\label{fig:training_validation_accuracy_curve_mobilenetv3large}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_mobilenetv3large} represents the precision curves of training and validation with respect to the number of epochs. 
+The best checkpoint training precision is 87.31\% and validation precision is 72.9\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3large/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of MobileNetV3Large Model}
+\label{fig:training_validation_precision_curve_mobilenetv3large}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_mobilenetv3large} represents the recall curves of training and validation with respect to the number of epochs. The 
+best checkpoint training recall is 39.06\% and validation recall is 30.34\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3large/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of MobileNetV3Large Model}
+\label{fig:training_validation_recall_curve_mobilenetv3large}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_mobilenetv3large} represents the AUC curves of training and validation with respect to the number of epochs. The best 
+checkpoint training auc is 97.17\% and validation auc is 94.46\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3large/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of MobileNetV3Large Model}
+\label{fig:training_validation_auc_curve_mobilenetv3large}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_mobilenetv3large} represents the loss curves of training and validation with respect to the number of epochs. It shows 
+the total hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.2732, focal 
+loss is 0.0113, contrastive loss is 2.2164, and label smoothing loss is 0.2184. The best checkpoint validation hybrid loss is 0.4150, focal loss is 0.0164, 
+contrastive loss is 3.5611, and label smoothing loss is 0.2370.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3large/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of MobileNetV3Large Model}
+\label{fig:training_validation_loss_curve_mobilenetv3large}
+\end{figure}
+
+\subsection{MobileNetV2 Model}
+During training time, total epoch was 14 and best epoch was 8.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_mobilenetv2} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 92.36\% and validation accuracy is 91.99\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv2/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of MobileNetV2 Model}
+\label{fig:training_validation_accuracy_curve_mobilenetv2}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_mobilenetv2} represents the precision curves of training and validation with respect to the number of epochs. The 
+best checkpoint training precision is 79.25\% and validation precision is 63.07\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv2/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of MobileNetV2 Model}
+\label{fig:training_validation_precision_curve_mobilenetv2}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_mobilenetv2} represents the recall curves of training and validation with respect to the number of epochs. The best 
+checkpoint training recall is 11.19\% and validation recall is 9.49\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv2/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of MobileNetV2 Model}
+\label{fig:training_validation_recall_curve_mobilenetv2}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_mobilenetv2} represents the AUC curves of training and validation with respect to the number of epochs. The best 
+checkpoint training auc is 91.86\% and validation auc is 88.96\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv2/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of MobileNetV2 Model}
+\label{fig:training_validation_auc_curve_mobilenetv2}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_mobilenetv2} represents the loss curves of training and validation with respect to the number of epochs. It shows the 
+total hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.3255, focal loss 
+is 0.0174, contrastive loss is 2.6189, and label smoothing loss is 0.2568. The best checkpoint validation hybrid loss is 0.4207, focal loss is 0.0207, contrastive loss 
+is 3.5226, and label smoothing loss is 0.2698.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv2/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of MobileNetV2 Model}
+\label{fig:training_validation_loss_curve_mobilenetv2}
+\end{figure}
+
+\subsection{MobileNet Model}
+During training time, total epoch was 13 and best epoch was 7.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_mobilenet} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 92.05\% and validation accuracy is 91.61\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenet/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of MobileNet Model}
+\label{fig:training_validation_accuracy_curve_mobilenet}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_mobilenet} represents the precision curves of training and validation with respect to the number of epochs. The 
+best checkpoint training precision is 69.9\% and validation precision is 46.72\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenet/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of MobileNet Model}
+\label{fig:training_validation_precision_curve_mobilenet}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_mobilenet} represents the recall curves of training and validation with respect to the number of epochs. The best 
+checkpoint training recall is 8.13\% and validation recall is 4.87\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenet/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of MobileNet Model}
+\label{fig:training_validation_recall_curve_mobilenet}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_mobilenet} represents the AUC curves of training and validation with respect to the number of epochs. The best 
+checkpoint training auc is 91.48\% and validation auc is 88.43\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenet/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of MobileNet Model}
+\label{fig:training_validation_auc_curve_mobilenet}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_mobilenet} represents the loss curves of training and validation with respect to the number of epochs. It shows the 
+total hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.3322, focal 
+loss is 0.0182, contrastive loss is 2.6718, and label smoothing loss is 0.2612. The best checkpoint validation hybrid loss is 0.4212, focal loss is 0.0215, 
+contrastive loss is 3.5133, and label smoothing loss is 0.2742.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenet/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of Mobilenet Model}
+\label{fig:training_validation_loss_curve_mobilenet}
+\end{figure}
+
+\subsection{EfficientNetB0 Model}
+During training time, total epoch was 18 and best epoch was 12.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_efficientnetb0} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 94.40\% and validation accuracy is 93.45\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb0/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of EfficientNetB0 Model}
+\label{fig:training_validation_accuracy_curve_efficientnetb0}
+\end{figure}     
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_efficientnetb0} represents the precision curves of training and validation with respect to the number of epochs. 
+The best checkpoint training precision is 88.58\% and validation precision is 79.07\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb0/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of EfficientNetB0 Model}
+\label{fig:training_validation_precision_curve_efficientnetb0}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_efficientnetb0} represents the recall curves of training and validation with respect to the number of epochs. The 
+best checkpoint training recall is 37.71\% and validation recall is 29.06\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb0/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of EfficientNetB0 Model}
+\label{fig:training_validation_recall_curve_efficientnetb0}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_efficientnetb0} represents the AUC curves of training and validation with respect to the number of epochs. The best 
+checkpoint training auc is 97.43\% and validation auc is 94.95\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb0/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of EfficientNetB0 Model}
+\label{fig:training_validation_auc_curve_efficientnetb0}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_efficientnetb0} represents the loss curves of training and validation with respect to the number of epochs. It shows 
+the total hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.2649, focal 
+loss is 0.0109, contrastive loss is 2.1369, and label smoothing loss is 0.2176. The best checkpoint validation hybrid loss is 0.4152, focal loss is 0.0152, 
+contrastive loss is 3.5774, and label smoothing loss is 0.2339.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb0/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of Efficientnetb0 Model}
+\label{fig:training_validation_loss_curve_efficientnetb0}
+\end{figure}
+
+\subsection{EfficientNetB7 Model}
+During training time, total epoch was 14 and best epoch was 8.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_efficientnetb7} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 93.67\% and validation accuracy is 92.89\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb7/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of EfficientNetB7 Model}
+\label{fig:training_validation_accuracy_curve_efficientnetb7}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_efficientnetb7} represents the precision curves of training and validation with respect to the number of epochs. 
+The best checkpoint training precision is 87.2\% and validation precision is 73.24\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb7/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of EfficientNetB7 Model}
+\label{fig:training_validation_precision_curve_efficientnetb7}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_efficientnetb7} represents the recall curves of training and validation with respect to the number of epochs. The 
+best checkpoint training recall is 28.23\% and validation recall is 23.16\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb7/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of EfficientNetB7 Model}
+\label{fig:training_validation_recall_curve_efficientnetb7}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_efficientnetb7} represents the AUC curves of training and validation with respect to the number of epochs. The best 
+checkpoint training auc is 96.51\% and validation auc is 94.16\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb7/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of EfficientNetB7 Model}
+\label{fig:training_validation_auc_curve_efficientnetb7}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_efficientnetb7} represents the loss curves of training and validation with respect to the number of epochs. It shows 
+the total hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.2722, focal 
+loss is 0.0123, contrastive loss is 2.1745, and label smoothing loss is 0.2306. The best checkpoint validation hybrid loss is 0.4206, focal loss is 0.0158, 
+contrastive loss is 3.6076, and label smoothing loss is 0.2442.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/Efficientnetb7/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of EfficientNetB7 Model}
+\label{fig:training_validation_loss_curve_efficientnetb7}
+\end{figure}
+
+\subsection{ResNet50 Model}
+During training time, total epoch was 13 and best epoch was 7.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_resnet50} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 94.91\% and validation accuracy is 93.33\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/resnet50/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of ResNet50 Model}
+\label{fig:training_validation_accuracy_curve_resnet50}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_resnet50} represents the precision curves of training and validation with respect to the number of epochs. The 
+best checkpoint training precision is 88.56\% and validation precision is 72.33\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/resnet50/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of ResNet50 Model}
+\label{fig:training_validation_precision_curve_resnet50}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_resnet50} represents the recall curves of training and validation with respect to the number of epochs. The best 
+checkpoint training recall is 44.7\% and validation recall is 32.39\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/resnet50/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of ResNet50 Model}
+\label{fig:training_validation_recall_curve_resnet50}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_resnet50} represents the AUC curves of training and validation with respect to the number of epochs. The overall 
+training auc is 97.68\% and validation auc is 94.68\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/resnet50/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of ResNet50 Model}
+\label{fig:training_validation_auc_curve_resnet50}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_resnet50} represents the loss curves of training and validation with respect to the number of epochs. It shows the 
+total hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.2662, focal 
+loss is 0.0106, contrastive loss is 2.1608, and label smoothing loss is 0.2135. The best checkpoint validation hybrid loss is 0.4121, focal loss is 0.0162, 
+contrastive loss is 3.5382, and label smoothing loss is 0.2347.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/resnet50/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of ResNet50 Model}
+\label{fig:training_validation_loss_curve_resnet50}
+\end{figure}
+
+\subsection{DenseNet121 Model}
+During training time, total epoch was 27 and best epoch was 21.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_densenet121} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 93.73\% and validation accuracy is 92.34\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/densenet121/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of DenseNet121 Model}
+\label{fig:training_validation_accuracy_curve_densenet121}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_densenet121} represents the precision curves of training and validation with respect to the number of epochs. The 
+best checkpoint training precision is 84.9\% and validation precision is 61.56\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/densenet121/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of DenseNet121 Model}
+\label{fig:training_validation_precision_curve_densenet121}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_densenet121} represents the recall curves of training and validation with respect to the number of epochs. The best 
+checkpoint training recall is 30.15\% and validation recall is 21.62\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/densenet121/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of DenseNet121 Model}
+\label{fig:training_validation_recall_curve_densenet121}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_densenet121} represents the AUC curves of training and validation with respect to the number of epochs. The best 
+checkpoint training auc is 94.64\% and validation auc is 89.73\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/densenet121/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of DenseNet121 Model}
+\label{fig:training_validation_auc_curve_densenet121}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_densenet121} represents the loss curves of training and validation with respect to the number of epochs. It shows 
+the total hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.3229, 
+focal loss is 0.0144, contrastive loss is 2.6487, and label smoothing loss is 0.2396. The best checkpoint validation hybrid loss is 0.4234, focal loss is 0.0224, 
+contrastive loss is 3.5420, and label smoothing loss is 0.2673.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/densenet121/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of DenseNet121 Model}
+\label{fig:training_validation_loss_curve_densenet121}
+\end{figure}
+
+\subsection{InceptionV3 Model}
+During training time, total epoch was 42 and best epoch was 36.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_inceptionv3} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 94.21\% and validation accuracy is 91.49\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/inceptionv3/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of InceptionV3 Model}
+\label{fig:training_validation_accuracy_curve_inceptionv3}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_inceptionv3} represents the precision curves of training and validation with respect to the number of epochs. 
+The best checkpoint training precision is 80.89\% and validation precision is 48.05\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/inceptionv3/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of InceptionV3 Model}
+\label{fig:training_validation_precision_curve_inceptionv3}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_inceptionv3} represents the recall curves of training and validation with respect to the number of epochs. 
+The best checkpoint training recall is 40\% and validation recall is 48.05\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/inceptionv3/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of InceptionV3 Model}
+\label{fig:training_validation_recall_curve_inceptionv3}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_inceptionv3} represents the AUC curves of training and validation with respect to the number of epochs. The best 
+checkpoint training auc is 89.85\% and validation auc is 80.51\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/inceptionv3/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of InceptionV3 Model}
+\label{fig:training_validation_auc_curve_inceptionv3}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_inceptionv3} represents the loss curves of training and validation with respect to the number of epochs. It shows 
+the total hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.4010, 
+focal loss is 0.0473, contrastive loss is 2.9213, and label smoothing loss is 0.3787. The best checkpoint validation hybrid loss is 0.4757, focal loss is 0.0590, 
+contrastive loss is 3.5387, and label smoothing loss is 0.4026.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/inceptionv3/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of InceptionV3 Model}
+\label{fig:training_validation_loss_curve_inceptionv3}
+\end{figure}
+
+\subsection{VGG16 Model}
+During training time, total epoch was 26 and best epoch was 20.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_vgg16} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 97.03\% and validation accuracy is 93.01\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg16/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of VGG16 Model}
+\label{fig:training_validation_accuracy_curve_vgg16}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_vgg16} represents the precision curves of training and validation with respect to the number of epochs. The best 
+checkpoint training precision is 93.88\% and validation precision is 62.77\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg16/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of VGG16 Model}
+\label{fig:training_validation_precision_curve_vgg16}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_vgg16} represents the recall curves of training and validation with respect to the number of epochs. The best 
+checkpoint training recall is 68.88\% and validation recall is 39.49\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg16/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of VGG16 Model}
+\label{fig:training_validation_recall_curve_vgg16}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_vgg16} represents the AUC curves of training and validation with respect to the number of epochs. The best checkpoint 
+training auc is 98.96\% and validation auc is 91.7\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg16/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of VGG16 Model}
+\label{fig:training_validation_auc_curve_vgg16}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_vgg16} represents the loss curves of training and validation with respect to the number of epochs. It shows the total 
+hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves.  The best checkpoint training hybrid loss is 0.2746, focal loss is 
+0.0070, contrastive loss is 2.3074, and label smoothing loss is 0.1948. The best checkpoint validation hybrid loss is 0.4248, focal loss is 0.0262, contrastive loss 
+is 3.5423, and label smoothing loss is 0.2608.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg16/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of VGG16 Model}
+\label{fig:training_validation_loss_curve_vgg16}
+\end{figure}
+
+\subsection{VGG19 Model} 
+During training time, total epoch was 26 and best epoch was 20.
+\\ \\
+\textbf{Accuracy Curve} 
+
+Figure \ref{fig:training_validation_accuracy_curve_vgg19} represents the accuracy curves of training and validation with respect to the number of epochs.  
+The best checkpoint training accuracy is 97.19\% and validation accuracy is 93.08\%. 
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg19/traning_validation_accuracy.png}
+\caption{Training and Validation Accuracy Curves of VGG19 Model}
+\label{fig:training_validation_accuracy_curve_vgg19}
+\end{figure}    
+\\ \\
+\textbf{Precision Curve}
+
+Figure \ref{fig:training_validation_precision_curve_vgg19} represents the precision curves of training and validation with respect to the number of epochs. The best 
+checkpoint training precision is 94.07\% and validation precision is 62.81\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg19/traning_validation_precision.png}
+\caption{Training and Validation Precision Curves of VGG19 Model}
+\label{fig:training_validation_precision_curve_vgg19}
+\end{figure}
+\\ \\
+\textbf{Recall Curve}
+
+Figure \ref{fig:training_validation_recall_curve_vgg19} represents the recall curves of training and validation with respect to the number of epochs. The best 
+checkpoint training recall is 70.69\% and validation recall is 41.71\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg19/traning_validation_recall.png}
+\caption{Training and Validation Recall Curves of VGG19 Model}
+\label{fig:training_validation_recall_curve_vgg19}
+\end{figure}
+\\ \\
+\textbf{AUC Curve}
+
+Figure \ref{fig:training_validation_auc_curve_vgg19} represents the AUC curves of training and validation with respect to the number of epochs. The best checkpoint 
+training auc is 99\% and validation auc is 91.53\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg19/traning_validation_auc.png}
+\caption{Training and Validation AUC Curves of VGG19 Model}
+\label{fig:training_validation_auc_curve_vgg19}
+\end{figure}
+\\ \\
+\textbf{Loss Curve}
+
+Figure \ref{fig:training_validation_loss_curve_vgg19} represents the loss curves of training and validation with respect to the number of epochs. It shows the total 
+hybrid loss and individual contrastive learning loss, focal loss and label smoothing loss curves. The best checkpoint training hybrid loss is 0.2747, focal loss is 
+0.0068, contrastive loss is 2.3133, and label smoothing loss is 0.1932. The best checkpoint validation hybrid loss is 0.4239, focal loss is 0.0256, contrastive loss 
+is 3.5427, and label smoothing loss is 0.2588.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg19/traning_validation_loss.png}
+\caption{Training and Validation Loss Curves of VGG19 Model}
+\label{fig:training_validation_loss_curve_vgg19}
+\end{figure} 
+\\ \\
+Table \ref{tab:summary_training_performance} represents the summary of training and validation performances. VGG19 has the highest accuracy, precision, recall, AUC during training time and recall during validation of 97.19\%, 94.07\%, 70.69\%, 99\% and 41.71\% respectively. InceptionV3 has the lowest AUC during training time, accuracy and AUC during validation of 89.85\%, 91.49\% and 80.51\% respectively. EfficientNetB0 has the highest accuracy, precision and AUC during validation time of 93.45\%, 79.07\% and 94.95\% respectively. Mobilenet has the lowest accuracy, precision and recall during training and precision and recall during validation of 92.05\%, 69.9\%, 8.13\%, 46.72\% and 4.87\% respectively.
+\\ \\
+Table \ref{tab:summary_loss_train_validation} represents the summary of the loss during the training and validation time. VGG19 has the lowest focal loss and label smoothing loss during training time of 0.0068 and 0.1932 respectively. InceptionV3 has the highest hybrid loss and focal loss during training and validation time, contrastive loss during training time and label smoothing loss during training and validation time of 0.401, 0.4757, 0.0473, 0.059, 2.9213, 0.3787, 0.4026 respectively. EfficientNetB0 has the lowest focal loss during validation, contrastive loss during training and label smoothing loss during validation of 0.0152, 2.1369, 0.2339 respectively. Mobilenet has the lowest contrastive loss and EfficientNetB7 has the highest during validation of 3.5133 and 3.6076 respectively.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Summary of the Training and Validation Performace}
+    \label{tab:summary_training_performance}
+    \renewcommand{\arraystretch}{1.4}
+    \rotatebox{90}{\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+        \hline
+        & \multicolumn{4}{|c|}{\textbf{Training}}
+        & \multicolumn{4}{|c|}{\textbf{Validation}} \\
+        \hline
+        \textbf{Model}
+        & \textbf{Accuracy}
+        & \textbf{Precision}
+        & \textbf{Recall}
+        & \textbf{AUC}
+        & \textbf{Accuracy}
+        & \textbf{Precision}
+        & \textbf{Recall}
+        & \textbf{AUC} \\
+        \hline
+        MobileNetV3Small
+        & 93.63\% & 83.92\% & 29.16\% & 95.79\%
+        & 93.15\% & 75.00\% & 26.67\% & 93.87\% \\
+        \hline
+        MobileNetV3Large
+        & 94.45\% & 87.31\% & 39.06\% & 97.17\%
+        & 93.25\% & 72.90\% & 30.34\% & 94.46\% \\
+        \hline
+        MobileNetV2
+        & 92.36\% & 79.25\% & 11.19\% & 91.86\%
+        & 91.99\% & 63.07\% & 9.49\% & 88.96\% \\
+        \hline
+        MobileNet
+        & \cellcolor{red!20}92.05\%
+        & \cellcolor{red!20}69.90\% & \cellcolor{red!20}8.13\% & 91.48\%
+        & 91.61\% & \cellcolor{red!20}46.72\% & \cellcolor{red!20}4.87\% & 88.43\% \\
+        \hline
+        EfficientNetB0
+        & 94.40\% & 88.58\% & 37.71\% & 97.43\%
+        & \cellcolor{green!20}93.45\%
+        & \cellcolor{green!20}79.07\%
+        & 29.06\%
+        & \cellcolor{green!20}94.95\% \\
+        \hline
+        EfficientNetB7
+        & 93.67\% & 87.20\% & 28.23\% & 96.51\%
+        & 92.89\% & 73.24\% & 23.16\% & 94.16\% \\
+        \hline
+        ResNet50
+        & 94.91\% & 88.56\% & 44.70\% & 97.68\%
+        & 93.33\% & 72.33\% & 32.39\% & 94.68\% \\
+        \hline
+        DenseNet121
+        & 93.73\% & 84.90\% & 30.15\% & 94.64\%
+        & 92.34\% & 61.56\% & 21.62\% & 89.73\% \\
+        \hline
+        InceptionV3
+        & 94.21\% & 80.89\% & 40.00\% & \cellcolor{red!20}89.85\%
+        & \cellcolor{red!20}91.49\%
+        & 48.05\% & 26.32\%
+        & \cellcolor{red!20}80.51\% \\
+        \hline
+        VGG16
+        & 97.03\%
+        & 93.88\%
+        & 68.88\%
+        & 98.96\%
+        & 93.01\% & 62.77\% & 39.49\% & 91.70\% \\
+        \hline
+        VGG19
+        & \cellcolor{green!20}97.19\%
+        & \cellcolor{green!20}94.07\%
+        & \cellcolor{green!20}70.69\%
+        & \cellcolor{green!20}99.00\%
+        & 93.08\% & 62.81\%
+        & \cellcolor{green!20}41.71\%
+        & 91.53\% \\
+        \hline
+        
+    \end{tabular}} 
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \caption{Summary of the Loss of Training and Validation}
+    \label{tab:summary_loss_train_validation}
+    \renewcommand{\arraystretch}{1.4}
+    \rotatebox{90}{
+        \begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+            \hline
+            & \multicolumn{2}{|c|}{\textbf{Hybrid Loss}}
+            & \multicolumn{2}{|c|}{\textbf{Focal Loss}}
+            & \multicolumn{2}{|c|}{\textbf{Contrastive Loss}}
+            & \multicolumn{2}{|c|}{\textbf{Label Smoothing Loss}} \\
+            \hline
+            \textbf{Model}
+            & \textbf{Training} & \textbf{Validation}
+            & \textbf{Training} & \textbf{Validation}
+            & \textbf{Training} & \textbf{Validation}
+            & \textbf{Training} & \textbf{Validation} \\
+            \hline
+            MobileNetV3Small
+            & 0.2836 & 0.4161
+            & 0.0133 & 0.0166
+            & 2.2807 & 3.5597
+            & 0.2309 & 0.2424 \\
+            \hline
+            MobileNetV3Large
+            & 0.2732 & 0.4150
+            & 0.0113 & 0.0164
+            & 2.2164 & 3.5611
+            & 0.2184 & 0.2370 \\
+            \hline
+            MobileNetV2
+            & 0.3255 & 0.4207
+            & 0.0174 & 0.0207
+            & 2.6189 & 3.5226
+            & 0.2568 & 0.2698 \\
+            \hline
+            MobileNet
+            & 0.3322 & 0.4212
+            & 0.0182 & 0.0215
+            & 2.6718 & \cellcolor{green!20}3.5133
+            & 0.2612 & 0.2742 \\
+            \hline
+            EfficientNetB0
+            & \cellcolor{green!20}0.2649 & 0.4152
+            & 0.0109 & \cellcolor{green!20}0.0152
+            & \cellcolor{green!20}2.1369 & 3.5774
+            & 0.2176 & \cellcolor{green!20}0.2339 \\
+            \hline
+            EfficientNetB7
+            & 0.2722 & 0.4206
+            & 0.0123 & 0.0158
+            & 2.1745 & \cellcolor{red!20}3.6076
+            & 0.2306 & 0.2442 \\
+            \hline
+            ResNet50
+            & 0.2662 & \cellcolor{green!20}0.4121
+            & 0.0106 & 0.0162
+            & 2.1608 & 3.5382
+            & 0.2135 & 0.2347 \\
+            \hline
+            DenseNet121
+            & 0.3229 & 0.4234
+            & 0.0144 & 0.0224
+            & 2.6487 & 3.5420
+            & 0.2396 & 0.2673 \\
+            \hline
+            InceptionV3
+            & \cellcolor{red!20}0.4010 & \cellcolor{red!20}0.4757
+            & \cellcolor{red!20}0.0473 & \cellcolor{red!20}0.0590
+            & \cellcolor{red!20}2.9213 & 3.5387
+            & \cellcolor{red!20}0.3787 & \cellcolor{red!20}0.4026 \\
+            \hline
+            VGG16
+            & 0.2746 & 0.4248
+            & 0.0070 & 0.0262
+            & 2.3074 & 3.5423
+            & 0.1948 & 0.2608 \\
+            \hline
+            VGG19
+            & 0.2747 & 0.4239
+            & \cellcolor{green!20}0.0068 & 0.0256
+            & 2.3133 & 3.5427
+            & \cellcolor{green!20}0.1932 & 0.2588 \\
+            \hline
+            
+        \end{tabular}
+    }
+\end{table} 
+
+% ------------------- Testing ------------------------------------
+
+\section{Testing Performance}
+The models are evaluated using the internal and external test datasets. 
+\subsection{MobileNetV3Small Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_mobilenetv3small} represents the performance of internal vs external test dataset for MobileNetV3Small model. The accuracy is for internal dataset is 93.5\% and external dataset is 92.44\%. The precision for internal dataset 80.64\% and for external dataset is 67.04\%. The recall for internal dataset is 28.92\% and external dataset is 18.25\%. The AUC for internal dataset is 94.91\% and for external dataset is 58.91\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3small/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for MobileNetV3Small Model}
+\label{fig:internal_external_test_dataset_performace_mobilenetv3small}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_mobilenetv3small} represents the loss curves of internal and external datasets. The contrastive loss for internal dataset is 3.6039 and for external dataset is 3.9045. The focal loss for internal dataset is 0.0149 and for external dataset is 0.0236. The label smoothing loss is for internal dataset is 0.2367 and for external dataset is 0.2682.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3small/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for MobileNetV3Small Model}
+\label{fig:internal_external_test_dataset_loss_mobilenetv3small}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_mobilenetv3small} represents the confusion matrix of internal and external datasets. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 1116 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenetv3small/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for MobileNetV3Small Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_mobilenetv3small}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_mobilenetv3small} represents the classwise performance of internal and external datasets, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision is achieved by Eczema\_Mild for the internal and external datasets, the highest recall is achieved by Eczema\_Moderate and Eczema\_Severe for the internal dataset and Eczema\_Mild for the external dataset, and the highest f1-score is achieved by Eczema\_Mild for the internal and external datasets.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenetv3small/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for MobileNetV3Small Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_mobilenetv3small}
+\end{figure}
+
+\subsection{MobileNetV3Large Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_mobilenetv3large} represents the performance of internal vs external test dataset for MobileNetV3Large model. The accuracy is for internal dataset is 93.85\% and external dataset is 92.72\%. The precision for internal dataset 78.71\% and for external dataset is 72.33\%. The recall for internal dataset is 35.87\% and external dataset is 20.44\%. The AUC for internal dataset is 95.36\% and for external dataset is 60.09\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3large/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for MobileNetV3Large Model}
+\label{fig:internal_external_test_dataset_performace_mobilenetv3large}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_mobilenetv3large} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.6138 and for external dataset is 4.0414. The focal loss for internal dataset is 0.0147 and for external dataset is 0.0223. The label smoothing loss is for internal dataset is 0.2303 and for external dataset is 0.2644.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv3large/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for MobileNetV3Large Model}
+\label{fig:internal_external_test_dataset_loss_mobilenetv3large}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_mobilenetv3large} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 736 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenetv3large/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for MobileNetV3Large Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_mobilenetv3large}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_mobilenetv3large} represents the classwise performance of internal and external dataset, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision is achieved by Eczema\_Mild for the internal dataset and Eczema\_Severe for the external dataset, the highest recall is achieved by Eczema\_Moderate for the internal dataset and Acne\_Moderate for the external dataset, and the highest f1-score is achieved by Eczema\_Mild and Eczema\_Severe for the internal dataset and Eczema\_Mild for the external dataset. 
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenetv3large/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for MobileNetV3Large Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_mobilenetv3large}
+\end{figure} 
+
+\subsection{MobileNetV2 Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_mobilenetv2} represents the performance of internal vs external test dataset for MobileNetV2 model. The accuracy is for internal dataset is 92.5\% and external dataset is 92.17\%. The precision for internal dataset 66.67\% and for external dataset is 69.53\%. The recall for internal dataset is 9.13\% and external dataset is 10.73\%. The AUC for internal dataset is 88.78\% and for external dataset is 51.03\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv2/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for MobileNetV2 Model}
+\label{fig:internal_external_test_dataset_performace_mobilenetv2}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison} 
+
+Figure \ref{fig:internal_external_test_dataset_loss_mobilenetv2} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.5329 and for external dataset is 3.802. The focal loss for internal dataset is 0.0207 and for external dataset is 0.027. The label smoothing loss is for internal dataset is 0.271 and for external dataset is 0.29.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenetv2/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for MobileNetV2 Model}
+\label{fig:internal_external_test_dataset_loss_mobilenetv2}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_mobilenetv2} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 711 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenetv2/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for MobileNetV2 Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_mobilenetv2}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_mobilenetv2} represents the classwise performance of internal and external dataset, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision, recall and f1-score are achieved by Eczema\_Mild for the internal and external datasets.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenetv2/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for MobileNetV2 Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_mobilenetv2}
+\end{figure}
+
+\subsection{MobileNet Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_mobilenet} represents the performance of internal vs external test dataset for MobileNet model. The accuracy is for internal dataset is 91.67\% and external dataset is 91.77\%. The precision for internal dataset 50.68\% and for external dataset is 64.36\%. The recall for internal dataset is 3.52\% and external dataset is 2.68\%. The AUC for internal dataset is 88.1\% and for external dataset is 46.11\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenet/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for MobileNet Model}
+\label{fig:internal_external_test_dataset_performace_mobilenet}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_mobilenet} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.5106 and for external dataset is 3.7108. The focal loss for internal dataset is 0.0215 and for external dataset is 0.0267. The label smoothing loss is for internal dataset is 0.2764 and for external dataset is 0.2934.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/mobilenet/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for MobileNet Model}
+\label{fig:internal_external_test_dataset_loss_mobilenet}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_mobilenet} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Moderate achieved high true positive counts, but for the internal dataset, 95 true Eczema\_Mild samples were predicted as Eczema\_Moderate and for the external dataset, 1237 true Eczema\_Mild samples were predicted as Eczema\_Moderate.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenet/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for MobileNet Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_mobilenet}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_mobilenet} represents the classwise performance of internal and external dataset, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision, recall and f1-score are achieved by Eczema\_Mild for the internal and external datasets.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenet/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for MobileNet Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_mobilenet}
+\end{figure}
+
+\subsection{EfficientNetB0 Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_efficientnetb0} represents the performance of internal vs external test dataset for EfficientNetB0 model. The accuracy is for internal dataset is 93.81\% and external dataset is 95.8\%. The precision for internal dataset 79.74\% and for external dataset is 68.15\%. The recall for internal dataset is 34.44\% and external dataset is 19.6\%. The AUC for internal dataset is 95.8\% and for external dataset is 59.11\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb0/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for EfficientNetB0 Model}
+\label{fig:internal_external_test_dataset_performace_efficientnetb0}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_efficientnetb0} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.6284 and for external dataset is 4.2. The focal loss for internal dataset is 0.0137 and for external dataset is 0.0232. The label smoothing loss is for internal dataset is 0.2282 and for external dataset is 0.2776.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb0/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for EfficientNetB0 Model}
+\label{fig:internal_external_test_dataset_loss_efficientnetb0}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_efficientnetb0} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 799 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/efficientnetb0/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for EfficientNetB0 Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_efficientnetb0}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_efficientnetb0} represents the classwise performance of internal and external datase, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision is achieved by Eczema\_Mild for the internal dataset and Eczema\_Severe for the external dataset, the highest recall is achieved by Eczema\_Moderate for the internal dataset and Eczema\_Mild for the external dataset, and the highest f1-score is achieved by Eczema\_Mild and Eczema\_Moderate for the internal dataset and Eczema\_Mild for the external dataset.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/efficientnetb0/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for EfficientNetB0 Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_efficientnetb0}
+\end{figure}
+
+\subsection{EfficientNetB7 Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_efficientnetb7} represents the performance of internal vs external test dataset for EfficientNetB7 model. The accuracy is for internal dataset is 93.3\% and external dataset is 92.99\%. The precision for internal dataset 81.79\% and for external dataset is 74.47\%. The recall for internal dataset is 25.21\% and external dataset is 24.15\%. The AUC for internal dataset is 94.96\% and for external dataset is 63.01\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb7/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for EfficientNetB7 Model}
+\label{fig:internal_external_test_dataset_performace_efficientnetb7}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_efficientnetb7} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.6438 and for external dataset is 3.9817. The focal loss for internal dataset is 0.0146 and for external dataset is 0.018. The label smoothing loss is for internal dataset is 0.2408 and for external dataset is 0.2553.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/efficientnetb7/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for EfficientNetB7 Model}
+\label{fig:internal_external_test_dataset_loss_efficientnetb7}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_efficientnetb7} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 900 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/efficientnetb7/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for EfficientNetB7 Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_efficientnetb7}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_efficientnetb7} represents the classwise performance of internal and external dataset, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision is achieved by Eczema\_Mild for the internal dataset and Eczema\_Severe for the external dataset, the highest recall is achieved by Eczema\_Mild for the internal and external datasets, and the highest f1-score is achieved by Eczema\_Mild for the internal and external datasets.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/efficientnetb7/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for EfficientNetB7 Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_efficientnetb7}
+\end{figure}
+
+\subsection{ResNet50 Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_resnet50} represents the performance of internal vs external test dataset for ResNet50 model. The accuracy is for internal dataset is 93.98\% and external dataset is 92.88\%. The precision for internal dataset 79.2\% and for external dataset is 66.44\%. The recall for internal dataset is 37.68\% and external dataset is 29.39\%. The AUC for internal dataset is 95.34\% and for external dataset is 61.44\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/resnet50/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for ResNet50 Model}
+\label{fig:internal_external_test_dataset_performace_resnet50}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_resnet50} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.6002 and for external dataset is 3.9822. The focal loss for internal dataset is 0.015 and for external dataset is 0.0229. The label smoothing loss is for internal dataset is 0.2299 and for external dataset is 0.2557.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/resnet50/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for ResNet50 Model}
+\label{fig:internal_external_test_dataset_loss_resnet50}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_resnet50} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 1143 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/resnet50/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for ResNet50 Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_resnet50}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_resnet50} represents the classwise performance of internal and external dataset, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision is achieved by Eczema\_Mild for the internal dataset and Eczema\_Moderate for the external dataset, the highest recall is achieved by Normal\_Dry for the internal dataset and Acne\_Moderate for the external dataset, and the highest f1-score is achieved by Eczema\_Mild for the internal and external datasets.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/resnet50/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for ResNet50 Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_resnet50}
+\end{figure}
+
+\subsection{DenseNet121 Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_densenet121} represents the performance of internal vs external test dataset for DenseNet121 model. The accuracy is for internal dataset is 92.48\% and external dataset is 92.31\%. The precision for internal dataset 65.94\% and for external dataset is 62.76\%. The recall for internal dataset is 20.08\% and external dataset is 18.84\%. The AUC for internal dataset is 89.02\% and for external dataset is 50.19\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/densenet121/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for DenseNet121 Model}
+\label{fig:internal_external_test_dataset_performace_densenet121}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_densenet121} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.5606 and for external dataset is 3.7416. The focal loss for internal dataset is 0.0215 and for external dataset is 0.0283. The label smoothing loss is for internal dataset is 0.2672 and for external dataset is 0.2919.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/densenet121/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for DenseNet121 Model}
+\label{fig:internal_external_test_dataset_loss_densenet121}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_densenet121} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 600 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/densenet121/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for DenseNet121 Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_densenet121}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_densenet121} represents the classwise performance of internal and external dataset, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision is achieved by Eczema\_Mild for the internal and external datasets, the highest recall is achieved by Eczema\_Moderate and Eczema\_Severe for the internal dataset and Eczema\_Mild for the external dataset, and the highest f1-score is achieved by Eczema\_Mild for the internal and external datasets.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/densenet121/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for DenseNet121 Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_densenet121}
+\end{figure}
+
+\subsection{InceptionV3 Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_inceptionv3} represents the performance of internal vs external test dataset for InceptionV3 model. The accuracy is for internal dataset is 91.67\% and external dataset is 91.45\%. The precision for internal dataset 50.09\% and for external dataset is 47.72\%. The recall for internal dataset is 27.02\% and external dataset is 27.63\%. The AUC for internal dataset is 78.29\% and for external dataset is 44.8\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/inceptionv3/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for InceptionV3 Model}
+\label{fig:internal_external_test_dataset_performace_inceptionv3}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_inceptionv3} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.5534 and for external dataset is 3.7173. The focal loss for internal dataset is 0.0496 and for external dataset is 0.0534. The label smoothing loss is for internal dataset is 0.3718 and for external dataset is 0.379.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/inceptionv3/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for InceptionV3 Model}
+\label{fig:internal_external_test_dataset_loss_inceptionv3}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_inceptionv3} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 576 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/inceptionv3/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for InceptionV3 Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_inceptionv3}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_inceptionv3} represents the classwise performance of internal and external dataset, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision, recall and f1-score are achieved by Eczema\_Mild for the internal and external datasets.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/inceptionv3/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for InceptionV3 Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_inceptionv3}
+\end{figure}
+
+\subsection{VGG16 Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_vgg16} represents the performance of internal vs external test dataset for VGG16 model. The accuracy is for internal dataset is 93.78\% and external dataset is 91.86\%. The precision for internal dataset 69.38\% and for external dataset is 52.27\%. The recall for internal dataset is 45.48\% and external dataset is 52.27\%. The AUC for internal dataset is 92.93\% and for external dataset is 52.6\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg16/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for VGG16 Model}
+\label{fig:internal_external_test_dataset_performace_vgg16}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_vgg16} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.5984 and for external dataset is 3.9169. The focal loss for internal dataset is 0.0207 and for external dataset is 0.0358. The label smoothing loss is for internal dataset is 0.2449 and for external dataset is 0.3022.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg16/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for VGG16 Model}
+\label{fig:internal_external_test_dataset_loss_vgg16}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_vgg16} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 976 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/vgg16/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for VGG16 Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_vgg16}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_vgg16} represents the classwise performance of internal and external dataset, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision is achieved by Eczema\_Mild for the internal dataset and Eczema\_Severe for the external dataset, the highest recall anf f1-score are achieved by Eczema\_Mild for the internal and external datasets.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/vgg16/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for VGG16 Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_vgg16}
+\end{figure}
+
+\subsection{VGG19 Model}
+
+\textbf{Dataset Performance}
+
+Figure \ref{fig:internal_external_test_dataset_performace_vgg19} represents the performance of internal vs external test dataset for VGG19 model. The accuracy is for internal dataset is 93.78\% and external dataset is 91.72\%. The precision for internal dataset 69.16\% and for external dataset is 50.61\%. The recall for internal dataset is 45.67\% and external dataset is 26.49\%. The AUC for internal dataset is 93.33\% and for external dataset is 52.91\%.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg19/internal_external_dataset_performance.png}
+\caption{Internal vs External Test Dataset Performance for VGG19 Model}
+\label{fig:internal_external_test_dataset_performace_vgg19}
+\end{figure}
+\\ \\
+\textbf{Loss Comparison}
+
+Figure \ref{fig:internal_external_test_dataset_loss_vgg19} represents the loss curves of internal and external dataset. The contrastive loss for internal dataset is 3.5994 and for external dataset is 3.8508. The focal loss for internal dataset is 0.0206 and for external dataset is 0.0356. The label smoothing loss is for internal dataset is 0.2445 and for external dataset is 0.301.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{images/vgg19/internal_external_dataset_loss.png}
+\caption{Internal vs External Test Dataset Loss Comparison for VGG19 Model}
+\label{fig:internal_external_test_dataset_loss_vgg19}
+\end{figure}
+\\ \\
+\textbf{Confusion Matrix}
+
+Figure \ref{fig:internal_external_test_dataset_confusion_matrix_vgg19} represents the confusion matrix of internal and external dataset. For the internal and external datasets, Eczema\_Mild and Eczema\_Moderate achieved high true positive counts, but for the external dataset, 1125 true Eczema\_Moderate samples were predicted as Eczema\_Mild.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/vgg19/internal_external_dataset_confusion_matrix.png}
+\caption{Internal vs External Test Dataset Confusion Matrix Comparison for VGG19 Model}
+\label{fig:internal_external_test_dataset_confusion_matrix_vgg19}
+\end{figure}
+\\ \\
+\textbf{Class-wise Classification Performace}
+
+Figure \ref{fig:internal_external_test_dataset_classwise_performance_vgg19} represents the classwise performance of internal and external dataset, where it shows the comparison of precision, recall, and f1-score for all the classes. Among the classes, the highest precision is achieved by Eczema\_Mild for the internal dataset and Eczema\_Severe for the external dataset, the highest recall is achieved by Normal\_Oily for the internal dataset and Eczema\_Mild for the external dataset, and the highest f1-score is achieved by Eczema\_Mild for the internal and external datasets.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/vgg19/internal_external_dataset_classwise_performance.png}
+\caption{Internal vs External Test Dataset Classwise Performace Comparison for VGG19 Model} 
+\label{fig:internal_external_test_dataset_classwise_performance_vgg19}
+\end{figure} 
+\\ \\
+Table \ref{tab:summary_test_performance} represents the summary of test performance with internal and external datasets. For the internal dataset, ResNet50 has the highest accuracy of 93.98\%, while Mobilenet and InceptionV3 have the lowest of 91.67\%, but for the external dataset, EfficientNetB7 has the highest of 92.99\%, while InceptionV3 has the lowest of 91.45\%. EfficientNetB7 has the highest precision of 81.79\% and 74.47\% for the internal and external datasets, respectively, while Inceptionv3 has the lowest of 50.09\% and 47.72\% for the internal and external datasets. VGG19 has the highest recall of 45.67\%, and ResNet50 has the highest of 29.39\% for the internal and external datasets, respectively, while MobileNet has the lowest of 3.52\% and 2.68\% for the internal and external datasets, respectively. EfficientNetB0 has the highest AUC of 95.8\% and 63.01\% for the internal and external datasets, respectively, while InceptionV3 has the lowest of 78.29\% and 44.8\% for the internal and external datasets, respectively.
+\\ \\
+Table \ref{tab:summary_loss_test} represents the summary of the loss of testing with internal and external datasets. For the internal dataset, InceptionV3 has the highest focal loss of 0.0496 and 0.0534 for the internal and external datasets, respectively, while EfficientNetB0 has the lowest of 0.0137, and EfficientNetB7 has 0.018 for the internal and external datasets, respectively. EfficientNetB7 has the highest contrastive loss of 3.6438, and EfficientNetB0 has the lowest of 4.2 for the internal and external datasets, respectively, while MobileNet has the lowest of 3.5106 and 3.7108 for the internal and external datasets, respectively. Inceptionv3 has the highest label smoothing loss of 0.3718 and 0.379 for the internal and external datasets, while EfficientNetB0 has the lowest of 0.2282, and EfficientNetB7 has 0.2553 for the internal and external datasets, respectively.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Summary of the Testing Performace}
+    \label{tab:summary_test_performance}
+    \renewcommand{\arraystretch}{1.4}
+    \rotatebox{90}{\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+        \hline
+        & \multicolumn{4}{|c|}{\textbf{Internal Dataset}} & \multicolumn{4}{|c|}{\textbf{External Dataset}} \\
+        \hline
+        \textbf{Model} & \textbf{Accuracy} & \textbf{Precision} & \textbf{Recall} & \textbf{AUC} & \textbf{Accuracy} & \textbf{Precision} & \textbf{Recall} & \textbf{AUC} \\
+        \hline
+        MobileNetV3Small & 93.5\% & 80.64\% & 28.92\% & 94.91\% & 92.44\% & 67.04\% & 18.25\% & 58.91\% \\
+        \hline
+        MobileNetV3Large & 93.85\% & 78.71\% & 35.87\% & 95.36\% & 92.72\% & 72.33\% & 20.44\% & 60.09\% \\
+        \hline
+        MobileNetV2 & 92.05\% & 66.67\% & 9.13\% & 88.78\% & 92.17\% & 69.53\% & 10.73\% & 51.03\% \\
+        \hline
+        MobileNet & \cellcolor{red!20}91.67\% & 50.68\% & \cellcolor{red!20}3.52\% & 88.10\% & 91.77\% & 64.36\% & \cellcolor{red!20}2.68\% & 46.11\% \\
+        \hline
+        EfficientNetB0 & 93.81\% & 79.74\% & 34.44\% & \cellcolor{green!20}95.8\% & 92.54\% & 68.15\% & 19.6\% & 59.11\% \\
+        \hline
+        EfficientNetB7 & 93.3\% & \cellcolor{green!20}81.79\% & 25.21\% & 94.96\% & \cellcolor{green!20}92.99\% & \cellcolor{green!20}74.47\% & 24.15\% & \cellcolor{green!20}63.01\% \\
+        \hline
+        ResNet50 & \cellcolor{green!20}93.98\% & 79.2\% & 37.68\% & 95.34\% & 92.88\% & 66.44\% & \cellcolor{green!20}29.39\% & 61.44\% \\
+        \hline
+        DenseNet121 & 92.48\% & 65.94\% & 20.08\% & 89.02\% & 92.31\% & 62.76\% & 18.84\% & 50.19\% \\
+        \hline
+        InceptionV3 & \cellcolor{red!20}91.67\% & \cellcolor{red!20}50.09\% & 27.02\% & \cellcolor{red!20}78.29\% & \cellcolor{red!20}91.45\% & \cellcolor{red!20}47.72\% & 27.63\% & \cellcolor{red!20}44.8\% \\
+        \hline
+        VGG16 & 93.78\% & 69.38\% & 45.48\% & 92.93\% & 91.86\% & 52.27\% & 26.7\% & 52.6\% \\
+        \hline
+        VGG19 & 93.78\% & 69.16\% & \cellcolor{green!20}45.67\% & 93.33\% & 91.72\% & 50.61\% & 26.49\% & 52.91\% \\
+        \hline
+    \end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \caption{Summary of the Loss of Testing with Internal and External Dataset}
+    \label{tab:summary_loss_test}
+    \renewcommand{\arraystretch}{1.4}
+    \rotatebox{90}{
+        \begin{tabular}{|c|c|c|c|c|c|c|}
+            \hline
+            & \multicolumn{2}{|c|}{\textbf{Focal Loss}} & \multicolumn{2}{|c|}{\textbf{Contrastive Loss}} & \multicolumn{2}{|c|}{\textbf{Label Smoothing Loss}} \\
+            \hline
+            \textbf{Model} & \textbf{Internal} & \textbf{External} & \textbf{Internal} & \textbf{External} & \textbf{Internal} & \textbf{External} \\
+            \hline
+            MobileNetV3Small & 0.0149 & 0.0236 & 3.6039 & 3.9045 & 0.2367 & 0.2682 \\
+            \hline
+            MobileNetV3Large & 0.0147 & 0.0223 & 3.6138 & 4.0414 & 0.2303 & 0.2644 \\
+            \hline
+            MobileNetV2 & 0.0207 & 0.0270 & 3.5329 & 3.8020 & 0.2710 & 0.2900 \\
+            \hline
+            MobileNet & 0.0215 & 0.0267 & \cellcolor{green!20}3.5106 & \cellcolor{green!20}3.7108 & 0.2764 & 0.2934 \\
+            \hline            
+            EfficientNetB0 & \cellcolor{green!20}0.0137 & 0.0232 & 3.6284 & \cellcolor{red!20}4.2000 & \cellcolor{green!20}0.2282 & 0.2776 \\
+            \hline
+            EfficientNetB7 & 0.0146 & \cellcolor{green!20}0.0180 & \cellcolor{red!20}3.6438 & 3.9817 & 0.2408 & \cellcolor{green!20}0.2553 \\
+            \hline            
+            ResNet50 & 0.0150 & 0.0229 & 3.6002 & 3.9822 & 0.2299 & 0.2557 \\
+            \hline
+            DenseNet121 & 0.0215 & 0.0283 & 3.5606 & 3.7416 & 0.2672 & 0.2919 \\
+            \hline
+            InceptionV3 & \cellcolor{red!20}0.0496 & \cellcolor{red!20}0.0534 & 3.5534 & 3.7173 & \cellcolor{red!20}0.3718 & \cellcolor{red!20}0.3790 \\
+            \hline
+            VGG16 & 0.0207 & 0.0358 & 3.5984 & 3.9169 & 0.2449 & 0.3022 \\
+            \hline
+            VGG19 & 0.0206 & 0.0356 & 3.5994 & 3.8508 & 0.2445 & 0.3010 \\
+            \hline
+        \end{tabular}
+    }
+\end{table}
+
+
+\section{Usages of XAI}
+\subsection{LIME}
+Figure \ref{fig:summary_visualization_lime} represents the LIME visualization of the models for a test image. The yellow outlines highlight the top positive contributing superpixels—regions whose presence increased the model's confidence for the prediction.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/summary_visualization.png}
+\caption{LIME Visualization of the Models}
+\label{fig:summary_visualization_lime}
+\end{figure}
+\subsection{Guided Backpropagation}
+Figure \ref{fig:summary_guided_back_propagation_1}, \ref{fig:summary_guided_back_propagation_2} and \ref{fig:summary_guided_back_propagation_3} represents the Guided Backpropagation visualization of the model prediction for a test image. The center images show the jet colormap where the dark blue represents near zero gradient magnitude or the low important regions and green, yellow and cyan represnts the higher positive gradient magnitude. The right images blend the original RGB images with the jet colormap.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenetv3small/guided_propagation.png}
+\includegraphics[width=1\textwidth]{images/mobilenetv3large/guided_propagation.png}
+\includegraphics[width=1\textwidth]{images/mobilenetv2/guided_propagation.png}
+\includegraphics[width=1\textwidth]{images/mobilenet/guided_propagation.png} 
+\caption{Guided Backpropagation Visualization of MobileNetV3Small, MobileNetV3Large, MobileNetV2 and MobileNet Models}
+\label{fig:summary_guided_back_propagation_1}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/efficientnetb0/guided_propagation.png}
+\includegraphics[width=1\textwidth]{images/efficientnetb7/guided_propagation.png}
+\includegraphics[width=1\textwidth]{images/resnet50/guided_propagation.png}
+\includegraphics[width=1\textwidth]{images/densenet121/guided_propagation.png} 
+\caption{Guided Backpropagation Visualization of EfficientNetB0, EfficientNetB7, ResNet50 and DenseNet121 Models}
+\label{fig:summary_guided_back_propagation_2}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/inceptionv3/guided_propagation.png}
+\includegraphics[width=1\textwidth]{images/vgg16/guided_propagation.png}
+\includegraphics[width=1\textwidth]{images/vgg19/guided_propagation.png}
+\caption{Guided Backpropagation Visualization of InceptionV3, VGG16 and VGG19 Models}
+\label{fig:summary_guided_back_propagation_3}
+\end{figure}
+
+\subsection{Occlusion Maps}
+Figure \ref{fig:summary_occlusion_1}, \ref{fig:summary_occlusion_2} and \ref{fig:summary_occlusion_3} represents the Occlusion maps visualization of the models for the test image. In the middle images, the red and yellow colors highlight the most important regions while dark blue has no effect. In the right images, the heatmap is placed over the original images. 
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/mobilenetv3small/occlusion.png}
+\includegraphics[width=1\textwidth]{images/mobilenetv3large/occlusion.png}
+\includegraphics[width=1\textwidth]{images/mobilenetv2/occlusion.png}
+\includegraphics[width=1\textwidth]{images/mobilenet/occlusion.png} 
+\caption{Occlusion Maps Visualization of MobileNetV3Small, MobileNetV3Large, MobileNetV2 and MobileNet Models}
+\label{fig:summary_occlusion_1}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/efficientnetb0/occlusion.png}
+\includegraphics[width=1\textwidth]{images/efficientnetb7/occlusion.png}
+\includegraphics[width=1\textwidth]{images/resnet50/occlusion.png}
+\includegraphics[width=1\textwidth]{images/densenet121/occlusion.png}  
+\caption{Occlusion Maps Visualization of EfficientNetB0, EfficientNetB7, ResNet50 and DenseNet121 Models}
+\label{fig:summary_occlusion_2}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=1\textwidth]{images/inceptionv3/occlusion.png}
+\includegraphics[width=1\textwidth]{images/vgg16/occlusion.png}
+\includegraphics[width=1\textwidth]{images/vgg19/occlusion.png}
+\caption{Occlusion Maps Visualization of InceptionV3, VGG16 and VGG19 Models}
+\label{fig:summary_occlusion_3}
+\end{figure}
+
+\section{Conclusion}
+This chapter presents the detailed outcome of the framework with proper figures. 
+

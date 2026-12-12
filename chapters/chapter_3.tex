@@ -1,0 +1,471 @@
+\section{Introduction}
+The proposed framework used the transfer learning method with the collected dataset. 
+
+\section{Dataset}
+In this study, 3 types of dataset is used. 
+\begin{itemize}
+    \item \textbf{Multi-Class Skin Disease Image Dataset with Severity Levels (MCDID-SL) \cite{MendeleySkinDataset}}: 
+    MCDID-SL contains 8 types of images - Acne\_Mild, Acne\_Moderate, Acne\_Severe, Eczema\_Mild, Eczema\_Moderate, Eczema\_Severe, Normal and Xyz. 
+    But, in this study, only Acne\_Mild, Acne\_Moderate, Acne\_Severe, Eczema\_Mild, Eczema\_Moderate and Eczema\_Severe are selected. 
+    The images were splitted into train, validation and test. For each disease, there were 454 training, 97 validation and 99 test images. 
+    \item \textbf{Oily, Dry and Normal Skin Types Dataset (ODN-STD) \cite{KaggleSkinTypesDataset}}: ODN-STD contains 3 different types of skin images - Dry, Oily and Normal. The images were splitted into train, validation and test. For Normal\_Dry, there were 652 training, 71 validation and 35 test images, for  Normal\_Oily, there were 1000 training, 80 validation and 40 test images and for Normal\_Normal, there were 1104 training, 111 validation and 59 test images. 
+    \item \textbf{Skin Burn Dataset (SBD) \cite{KaggleSkinBurnDataset}}: SBD contains 2668 files where there were image files and text files. The text files represent the details of corresponding image files. The details contains the severity level of burn and the region of the burn area in the image. Using the details, I created separate image files and stored them in Burn\_Mild, Burn\_Moderate and Burn\_Severe folders. Then I splitted the images into training, test and validation with 70:15:15 ratios. 
+\end{itemize}
+Besides them, I have created a separate dataset for external testing. The dataset contains the images of Burn skins \cite{Abbas2024SkinBurnDataset}, Normal skins \cite{KatochNormalDryOilySkinDataset} and Acne diseases \cite{LeXuanHieuAcneSeverityDataset}.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{images/class_distribution_train_test_validation.png}
+    \caption{Class Distribution Across Training, Validation and Internal Test Sets} 
+    \label{fig:class_distribution_train_validation_test}
+\end{figure}
+\\ \\
+Figure \ref{fig:class_distribution_train_validation_test} presents the class distribution of the dataset across training, validation and internal test. 
+Figure \ref{fig:condition_severity_training_image}, \ref{fig:condition_severity_validation_image}, \ref{fig:condition_severity_internal_test_image} and \ref{fig:condition_severity_external_test_image} presents the sample images of the dataset for training, validation, internal testing and external testing respectively. 
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{images/train_acne.png}
+    \includegraphics[width=1\textwidth]{images/train_eczema.png}
+    \includegraphics[width=1\textwidth]{images/train_burn.png}
+    \includegraphics[width=1\textwidth]{images/train_normal.png}
+    \caption{Sample Training Images in Each Condition-Severity Category} 
+    \label{fig:condition_severity_training_image}
+\end{figure}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{images/validation_acne.png}
+    \includegraphics[width=1\textwidth]{images/validation_eczema.png}
+    \includegraphics[width=1\textwidth]{images/validation_burn.png}
+    \includegraphics[width=1\textwidth]{images/validation_normal.png}
+    \caption{Sample Validation Images in Each Condition-Severity Category} 
+    \label{fig:condition_severity_validation_image}
+\end{figure}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{images/test_acne.png}
+    \includegraphics[width=1\textwidth]{images/test_eczema.png}
+    \includegraphics[width=1\textwidth]{images/test_burn.png}
+    \includegraphics[width=1\textwidth]{images/test_normal.png}
+    \caption{Sample Internal Test Images in Each Condition-Severity Category} 
+    \label{fig:condition_severity_internal_test_image}
+\end{figure}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{images/external_acne.png}
+    \includegraphics[width=1\textwidth]{images/external_burn.png}
+    \includegraphics[width=1\textwidth]{images/external_normal.png}
+    \caption{Sample External Test Images in Each Condition-Severity Category} 
+    \label{fig:condition_severity_external_test_image}
+\end{figure}
+\section{Data Preprocessing}
+Before processing data, I checked -
+\begin{itemize}
+    \item image accessibility
+    \item image modes
+    \item invalid and corrupted images
+    \item duplicate images common in multiple classes and deleted them
+\end{itemize}
+After checking the images, then I processed the images as follows - 
+\begin{enumerate}
+    \item resize the images to $224 \times 224$ pixels
+    \item convert the images to RGB
+    \item verify the resized and converted images
+    \item renamed the images with this format - conditionName\_severityLevel\_serialNumber
+\end{enumerate}
+
+\section{Metadata Generation}
+I generated csv files with the training, validation, internal and external test images which contains filepath, filename, condition, severity and label. Table \ref{tab:csv_example} presents the sample of the csv files. 
+Then I generated a metadata.json file which contains - image\_height, image\_width, channels, total\_images, total\_labels, list of labels, list of label\_to\_index, list of index\_to\_label and split\_count. Table \ref{lst:metadata_example} presents the sample of the metadata file.
+
+\begin{table}[!htbp]
+    \centering
+    \caption{Example of the Dataset CSV File}
+    \label{tab:csv_example}
+
+    \small
+    \renewcommand{\arraystretch}{1.4}
+
+    \begin{tabularx}{\textwidth}{|X|c|c|c|c|}
+        \hline
+        \textbf{filepath} &
+        \textbf{filename} &
+        \textbf{condition} &
+        \textbf{severity} &
+        \textbf{label} \\
+        \hline
+
+        \scriptsize
+        C:/Users/aurna/Documents/\newline
+        brac\_thesis/dataset/train/acne/mild/\newline
+        acne\_mild\_001.jpg
+        &
+        \scriptsize acne\_mild\_001.jpg
+        & Acne & Mild & \scriptsize Acne\_Mild \\
+        \hline
+
+        \scriptsize
+        C:/Users/aurna/Documents/\newline
+        brac\_thesis/dataset/train/acne/mild/\newline
+        acne\_mild\_002.jpg
+        &
+        \scriptsize acne\_mild\_002.jpg
+        & Acne & Mild & \scriptsize Acne\_Mild \\
+        \hline
+
+        \scriptsize
+        C:/Users/aurna/Documents/\newline
+        brac\_thesis/dataset/train/acne/mild/\newline
+        acne\_mild\_003.jpg
+        &
+        \scriptsize acne\_mild\_003.jpg
+        & Acne & Mild & \scriptsize Acne\_Mild \\
+        \hline
+
+        \scriptsize
+        C:/Users/aurna/Documents/\newline
+        brac\_thesis/dataset/train/acne/mild/\newline
+        acne\_mild\_004.png
+        &
+        \scriptsize acne\_mild\_004.png
+        & Acne & Mild & \scriptsize Acne\_Mild \\
+        \hline
+
+        \scriptsize
+        C:/Users/aurna/Documents/\newline
+        brac\_thesis/dataset/train/acne/mild/\newline
+        acne\_mild\_005.jpg
+        &
+        \scriptsize acne\_mild\_005.jpg
+        & Acne & Mild & \scriptsize Acne\_Mild \\
+        \hline
+
+    \end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+    \centering
+    \caption{Example of the Metadata}
+    \label{lst:metadata_example}
+    \begin{minipage}{\textwidth}
+        \footnotesize
+    \begin{verbatim}
+    {
+        "image_height": 224,
+        "image_width": 224,
+        "channels": 3,
+        "total_images": 9271,
+        "total_labels": 12,
+        "labels": [
+            "Acne_Mild",
+            "Acne_Moderate",
+            "Acne_Severe",
+            "Burn_Mild",
+            "Burn_Moderate",
+            "Burn_Severe",
+            "Eczema_Mild",
+            "Eczema_Moderate",
+            "Eczema_Severe",
+            "Normal_Dry",
+            "Normal_Normal",
+            "Normal_Oily"
+        ],
+        "label_to_index": {
+            "Acne_Mild": 0,
+            "Acne_Moderate": 1,
+            "Acne_Severe": 2,
+            "Burn_Mild": 3,
+            "Burn_Moderate": 4,
+            "Burn_Severe": 5,
+            "Eczema_Mild": 6,
+            "Eczema_Moderate": 7,
+            "Eczema_Severe": 8,
+            "Normal_Dry": 9,
+            "Normal_Normal": 10,
+            "Normal_Oily": 11
+        },
+        "index_to_label": {
+            "0": "Acne_Mild",
+            "1": "Acne_Moderate",
+            "2": "Acne_Severe",
+            "3": "Burn_Mild",
+            "4": "Burn_Moderate",
+            "5": "Burn_Severe",
+            "6": "Eczema_Mild",
+            "7": "Eczema_Moderate",
+            "8": "Eczema_Severe",
+            "9": "Normal_Dry",
+            "10": "Normal_Normal",
+            "11": "Normal_Oily"
+        },
+        "split_counts": {
+            "train": 7021,
+            "validation": 1187,
+            "test": 1063
+        }
+    }
+    \end{verbatim}
+    \end{minipage}
+\end{table}
+
+\section{Build Model}
+I used MobileNetV3Small, MobileNetV3Large, MobileNetV2, MobileNet, EfficientNetB0, EfficientNetB7, ResNet50, DenseNet121, InceptionV3, VGG16 and VGG19 as base model for comparison. Then I created the model as follows - 
+\begin{itemize}    
+    \item \textbf{base\_model.trainable = False}: It freezes the pretained model's weights so that they are not updated during training.
+    % \item \textbf{Data Augmentation}: Used the horizontal flip, random rotation of factor 0.05 and random zoom of height and width factor of 0.1 to increase the diversity of the training images. 
+    \item \textbf{GlobalAveragePooling2D}: It converts the 2D feature map into 1D feature vector by calculating the average value of each feature map.
+    \item \textbf{BatchNormalization}: It normalizes the activations of the layer during training. It makes the training more stable and can improve convergence.
+    \item \textbf{Dropout 0.3}: It randomly deactivates 30\% of the input units during each training step. It will reduce overfitting and improve the model's ability to generalize to unseen data.
+    \item \textbf{Dense 256}: It creates a fully connected layer containing 256 neurons.
+    % \item \textbf{UnitNormalization}: It normalizes a vector to have a unit length and performs L2 normalization by default. L2 normalization is the mathematical operation of scaling a vector so that its Euclidean (L2) norm becomes 1. The mathematical equation is -
+    % \begin{equation}
+    %     \hat{\mathbf{x}} = \frac{\mathbf{x}}{\|\mathbf{x}\|_2}
+    %     = \frac{\mathbf{x}}{\sqrt{\sum_{i=1}^{n} x_i^2}}
+    % \label{eq:l2_normalization}
+    % \end{equation}
+
+    % where, 
+    % \begin{itemize}
+    % \item $\mathbf{x}$ = Original feature vector.
+    % \item $\hat{\mathbf{x}}$ = Normalized feature vector.
+    % \item $\|\mathbf{x}\|_2$ = L2 norm (Euclidean norm).
+    % \item $n$ = Number of features.
+    % \end{itemize}
+    % \item \textbf{Relu(Rectified Linear Unit) Activation}: It will introduce non-linearity into the neural network so that the model can learn more complex patterns. The mathematical equation is -
+    % \begin{equation}
+    %     f(x) = \max(0,x)
+    % \end{equation}
+    % \equationentry{Relu}
+    % \item \textbf{L2 Regularization}: It will reduce overfitting and add a penalty term to the total loss function which mathematical equation is -
+    % \begin{equation}
+    %     L_{\text{total}} = L_{\text{original}} +
+    %     \lambda \sum_i w_i^2
+    % \end{equation}
+    
+    % Where,
+    % \[
+    % \lambda = 0.0001
+    % \]
+     \item \textbf{Sigmoid Activation}: It will convert each neuron's output into a value between 0 and 1. The mathematical equation - 
+    \begin{equation}
+        \sigma(x) = \frac{1}{1 + e^{-x}}
+    \end{equation}      
+\end{itemize}
+\begin{figure}
+    \centering
+    \includegraphics[width=1\textwidth]{images/model_architecture.drawio.png}
+    \caption{Architecture of The Proposed Model}
+    \label{fig:proposed_model_architecture}
+\end{figure}
+
+Figure \ref{fig:proposed_model_architecture} presents the architecture of the proposed model.
+
+\section{Hybrid Loss Function}
+I used the hybrid loss function to improve the learning capability of a neural network by addressing different aspects of the learning problem. As a hybrid loss function, I used the sum of $ALPHA\_CL \times Supervised Contrasive Loss$, $BETA\_FOCAL \times Binary Focal Loss$ and $GAMMA\_SMOOTH \times Label Smoothing Loss$ where, $ALPHA\_CL$ = 0.10, $BETA\_FOCAL$ = 0.70, $GAMMA\_SMOOTH$ = 0.20. 
+\begin{itemize}
+    \item \textbf{Binary Focal Loss}: It modified version of Binary Cross-Entropy (BCE) loss designed to address the problem of class imbalance and improve learning from difficult classification examples. The mathematical equation -
+    \begin{equation}
+    FL(p_t) = -\alpha_t (1-p_t)^\gamma \log(p_t) 
+    \label{eq:binary_focal_loss}
+\end{equation}
+\begin{equation}
+    p_t = y p + (1-y)(1-p)
+\end{equation}
+\begin{equation}
+    \alpha_t = y\alpha + (1-y)(1-\alpha)
+\end{equation}
+
+where,
+\begin{itemize}
+    \item $FL(p_t)$ = Binary focal loss.
+    \item $y$ = Ground-truth binary label (0 or 1).
+    \item $p$ = Predicted probability of the positive class.
+    \item $p_t$ = Predicted probability of the correct target.
+    \item $\alpha$ = Class-balancing factor = 0.25.
+    \item $\alpha_t$ = Class-specific balancing weight.
+    \item $\gamma$ = Focusing parameter = 2.
+    \item $\log(p_t)$ = Natural logarithm of the predicted probability.
+\end{itemize}
+
+\item \textbf{Label smoothing Loss}: It is a regularization technique used to reduce overconfidence in neural network predictions. In this implementation, the original binary target labels are smoothed towards 0.5 using a predefined smoothing factor. Subsequently, Binary Cross-Entropy is calculated using the smoothed targets and predicted probabilities. The mathematical equation -
+\begin{equation}
+    y_{\text{smooth}} =
+    y(1-\epsilon) + 0.5\epsilon
+    \label{eq:label_smoothing}
+\end{equation}
+\begin{equation}
+    L_{\text{BCE}} =
+    -\left[
+    y_{\text{smooth}}\log(p)
+    +(1-y_{\text{smooth}})\log(1-p)
+    \right]
+    \label{eq:binary_cross_entropy}
+\end{equation}
+\begin{equation}
+    L_{\text{LS}} =
+    \frac{1}{N}
+    \sum_{i=1}^{N}
+    L_{\text{BCE}}^{(i)}
+    \label{eq:label_smoothing_loss}
+\end{equation}
+
+where, 
+\begin{itemize}
+    \item $y$ = Original binary ground-truth label (0 or 1).
+    \item $y_{\text{smooth}}$ = Smoothed ground-truth label.
+    \item $\epsilon$ = Label smoothing factor = 0.05.
+    \item $p$ = Predicted probability of the positive class.
+    \item $L_{\text{BCE}}$ = Binary cross-entropy loss.
+    \item $L_{\text{LS}}$ = Mean label smoothing loss.
+    \item $N$ = Number of samples in the batch.
+\end{itemize}
+
+\item \textbf{Supervised Contrastive Loss}: It helps to improve the discriminative capability of the learned feature representations. The mathematical equation -
+\begin{equation}
+    \mathbf{z}_i =
+    \frac{\mathbf{h}_i}{\|\mathbf{h}_i\|_2}
+    \label{eq:embedding_normalization}
+\end{equation}
+\begin{equation}
+    s_{ij} = \mathbf{z}_i^T \mathbf{z}_j
+    \label{eq:cosine_similarity}
+\end{equation}
+\begin{equation}
+    q_{ij} = \frac{s_{ij}}{\tau}
+    \label{eq:temperature_scaling}
+\end{equation}
+\begin{equation}
+    M_{ij} =
+    \begin{cases}
+        1, & \text{if } \mathbf{y}_i^T\mathbf{y}_j > 0
+        \text{ and } i \neq j,\\
+        0, & \text{otherwise}.
+    \end{cases}
+    \label{eq:positive_pair_mask}
+\end{equation}
+\begin{equation}
+    \log P_{ij} =
+    q_{ij} -
+    \log \left(
+        \sum_{\substack{a=1\\a\neq i}}^{B}
+        \exp(q_{ia})
+    \right)
+    \label{eq:contrastive_log_probability}
+\end{equation}
+\begin{equation}
+    L_i =
+    -\frac{1}{|P(i)|}
+    \sum_{j \in P(i)}
+    \log P_{ij}
+    \label{eq:individual_contrastive_loss}
+\end{equation}
+\begin{equation}
+    L_{\text{contrastive}} =
+    \frac{1}{|\mathcal{V}|}
+    \sum_{i \in \mathcal{V}} L_i
+    \label{eq:supervised_contrastive_loss}
+\end{equation}
+
+where,
+\begin{itemize}
+    \item $\mathbf{h}_i$: Original embedding vector of sample $i$.
+    \item $\mathbf{z}_i$: L2-normalized embedding vector of sample $i$.
+    \item $\mathbf{y}_i$: Ground-truth label vector of sample $i$.
+    \item $s_{ij}$: Cosine similarity between embeddings $i$ and $j$.
+    \item $\tau$: Temperature scaling parameter = 0.07.
+    \item $q_{ij}$: Temperature-scaled similarity score.
+    \item $M_{ij}$: Positive pair indicator.
+    \item $B$: Number of samples in a training batch.
+    \item $P(i)$: Set of positive samples corresponding to anchor sample $i$.
+    \item $|P(i)|$: Number of positive samples for anchor $i$.
+    \item $\mathcal{V}$: Set of valid anchor samples.
+    \item $L_i$: Contrastive loss for anchor sample $i$.
+    \item $L_{\text{contrastive}}$: Final supervised contrastive loss.
+\end{itemize}
+\end{itemize}
+
+\section{Compile Model}
+After building the model, I compiled it as follows -
+\begin{enumerate}
+    \item \texttt{optimizers.Adam(learning\_rate=0.0001)}.
+    \begin{itemize}
+        \item Adam (Adaptive Moment Estimation) Uses moving averages of past gradients to smooth parameter updates and adjusts the learning rate for individual parameters based on previous gradients. 
+        \item The learning rate determines how much the model's weights are adjusted during each optimization step.
+    \end{itemize}
+    % \item Binary Cross Entropy as loss function. It measures the difference between the actual labels and the predicted probabilities. The mathematical equation is -
+    % \begin{equation}
+    %     L = -\frac{1}{N}\sum_{i=1}^{N}
+    %     \left[
+    %     y_i\log(p_i) + (1-y_i)\log(1-p_i)
+    %     \right]    
+    % \end{equation}
+    % where, \(N\) = Number of output classes, \(y_i\) = Actual label (0 or 1), \(p_i\) = Predicted probability.
+    \item used the following matrics - 
+    \begin{itemize}
+        \item Binary Accuracy: It measures the proportion of correctly predicted binary labels by comparing the predicted values with the actual labels using a predefined threshold, typically 0.5. A prediction is considered correct when the predicted binary value matches the actual binary label. The mathematical equation is -
+        \begin{equation}
+            \text{Binary Accuracy} =
+            \frac{\text{Number of Correct Binary Predictions}}
+            {\text{Total Number of Binary Predictions}}
+        \end{equation}
+        \item Precision: It measures how many of the positive predictions made by the model are actually correct. The mathematical equation is -
+        \begin{equation}
+            \text{Precision} = \frac{TP}{TP+FP}
+        \end{equation}
+        where, TP = True True Positives and FP = False Positives.
+        \item Recall: It measures how many of the actual positive cases the model successfully identifies. The mathematical equation -
+        \begin{equation}
+            \text{Recall} = \frac{TP}{TP+FN}
+        \end{equation}
+        where, TP = True Positives and FN = False Negatives
+        \item AUC (Area Under the Curve): It measures how well the model distinguishes between positive and negative classes across different classification thresholds. The mathematical equation -
+        \begin{equation}
+            TPR = \frac{TP}{TP+FN}
+        \end{equation}
+        \begin{equation}
+            FPR = \frac{FP}{FP+TN}
+        \end{equation}
+        \begin{equation}
+            AUC = \int_{0}^{1} TPR(FPR)\,d(FPR)
+        \end{equation}
+        
+        where, TPR = True Positive Rate and FPR = False Positive Rate
+    \end{itemize}
+\end{enumerate}
+
+\section{Callbacks}
+I set the Callbacks as follows -
+\begin{enumerate}
+    \item \texttt{callbacks.ModelCheckpoint()}: It saves the model during training whenever the model achieves an improvement in the monitored validation metric.
+    \begin{itemize}
+        \item \texttt{monitor="val\_loss"}: The Callbacks evaluates the validation loss after each epoch.
+        \item \texttt{mode="min"}: It means when the validation loss decreases, the model should be saved.
+        \item \texttt{save\_best\_only=True}: This ensures only the best performing model should be saved.
+        \item \texttt{save\_weights\_only=True}: This ensures to save the weights only. 
+        \item \texttt{verbose=1}: It enables progress message in the console.    
+    \end{itemize}
+    \item \texttt{callbacks.ReduceLROnPlateau()}: It reduces the learning rate when the model stops improving its validation performance.
+    \begin{itemize}
+        \item \texttt{monitor="val\_loss"}: It evaluates the validation loss after each epoch.
+        \item \texttt{factor=0.2}: It specifies the factor by which the learning rate is multiplied when a reduction is triggered.
+        \item \texttt{patience=3}: It specifies how many consecutive epochs the callback waits without improvement before reducing the learning rate.
+        \item \texttt{min\_lr=1e-6}: It specifies the minimum learning rate allowed.
+        \item \texttt{verbose=1}: It displays messages in the console whenever the learning rate changes.
+    \end{itemize}
+    \item \texttt{callbacks.EarlyStopping()}: It stops model training when the monitored performance metric stops improving for a specified number of consecutive epochs.
+    \begin{itemize}
+        \item \texttt{monitor="val\_loss"}: It evaluates the validation loss after each epoch.
+        \item \texttt{patience=6}: It specifies how many consecutive epochs without improvement the callback waits before stopping training.
+        \item \texttt{restore\_best\_weights=True}: It restores the model's weights from the epoch that achieved the lowest monitored validation loss.
+        \item \texttt{verbose=1}: It displays a message when training stops.
+    \end{itemize}
+\end{enumerate}
+
+\section{Conclusion}
+This chapter describes the whole methodology of the proposed framework. It describes about the dataset, how data were processed before training the model, how the model was built, how it was compiled and how the callbacks were set. Figure \ref{fig:research_methodology} presents the architecture of the proposed framework.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=1\textwidth]{images/framework.drawio.png}
+    \caption{The Architecture of the Proposed Framework} 
+    \label{fig:research_methodology}
+\end{figure}
+

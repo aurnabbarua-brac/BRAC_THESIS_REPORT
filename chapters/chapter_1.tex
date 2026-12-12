@@ -1,0 +1,88 @@
+Skin condition is an interesting topic for the human being. 
+We use a mirror to know the skin condition of our face at least before going out. 
+We use several skin-rated products to improve our skin conditions. 
+But, because of the little learning of medical knowledge, most of the people get scared when they see something different in their skin. 
+So, they want to go to clinics or hospitals to consult with the doctors. 
+But it cannot be possible for everyone to go there immediately or on that day because of the tight schedule or economic problems. 
+To solve this problem, some researchers are working hard to create artificial intelligence (AI) systems so that people can get to know about their skin conditions sitting idle at home. 
+But the research still focuses on the classification of the skin diseases or conditions. 
+So, users cannot get to know the severity levels of their diseases or conditions.
+Besides, users need to use separate models to detect the diseases, burns, or skin types. 
+To overcome these problems, in this study I propose a single lightweight model that can detect various diseases, burned skins, and normal skins with their severity levels. 
+\newline \newline
+According to World Health Organization (WHO), ``Skin diseases are among the most common and disabling health conditions worldwide, affecting people in every country and setting.
+An estimated 4.69 billion incident cases occur annually; they rank among the top ten causes of disability globally.
+The impact of skin disease extends far beyond physical health. 
+Because skin changes are visible, they frequently lead to stigma, discrimination, social isolation, and mental health conditions. 
+In some cases, individuals face violence. 
+The stigma associated with skin disease is deeply ingrained in many societies and can amplify suffering, limit access to care, perpetuate inequalities, and cause profound psychosocial harm.'' \cite{WHO2026}
+\newline \newline
+For the above problems, users want an intelligence system that can tell them how their skin looks at the present time or if they face any skin diseases. 
+This can give users confidence to present themselves to others. 
+This study focuses on solving these problems by highlighting the detailed conditions of their skins. 
+\newline \newline
+However, an intelligence system with the proper knowledge of human skin conditions can be a great assistive tool for the expert dermatologists to control the high traffic of patients in their clinics or hospitals. 
+This study focuses on building such a system for the experts as well. 
+% \newline \newline
+% A lightweight intelligence system can be a great choice for the users, as it can work on their mobile devices with no internet connection. Internet connection may be rare in some areas. For this reason, this study focuses on creating a lightweight system.
+\newline \newline
+The remainder of the report is organized as follows: chapter 2 contains the Literature Review, chapter 3 contains the Research Methodology, chapter 4 contains the Results, and chapter 5 contains the Conclusion and the Future Work. 
+
+% --------------- new content ends here -------------------
+
+% Skin condition affect people's appearance and physical health of different ages.
+% Identification of the conditions such as acne, eczema, burns with severity levels are necessary as fast as possible for proper care and treatment. 
+% But, immediate dermatological service can be difficult in some areas because of the limited availability of specialists and the consultation costs.  
+% Additionally, to improve the appearance, identification of dry, oily skin types are also important. 
+% These challenges have encouraged researchers to investigate computer-aided systems that can analyze skin images and identify skin condition which can be helpful for users and computers for further research without replacing the specialists.
+% \\
+% The development of artificial intelligence have created opportunities for analyzing medical images. While Convolutional Neural Networks (CNNs) can learn visual features from images, transfer learning allows pretrained models to adapt their existing knowledge to new tasks instead of learning from scratch.
+% For this reason, using the pretrained models like EfficientNetB0, MobileNetV2 and ResNet50 would be a great choice for comparison for the best models as they are different in size and technique.
+% \\
+% Although deep learning models can classify images, their prediction do not make it clear which visual features influenced the results. This 
+
+
+
+
+
+% Skin conditions affect people of different ages and can influence both physical health and quality of life. Conditions such as acne, eczema, and burns may vary in their appearance and severity, making accurate identification important for appropriate care. However, access to dermatological services can be difficult in some areas because of the limited availability of specialists, consultation costs, and geographical barriers. These challenges have encouraged researchers to investigate computer-aided systems that can analyze skin images and assist with the identification of skin conditions. Such systems may provide useful preliminary information, although they cannot replace professional medical diagnosis.
+
+% Recent developments in artificial intelligence have created new opportunities for analyzing medical images. Convolutional Neural Networks (CNNs) can learn visual features from images and use them to distinguish between different categories. Transfer learning provides another approach by allowing models trained on large image datasets to be adapted to specific classification tasks. Models such as EfficientNetB0, MobileNetV2, and ResNet50 offer different architectural approaches to feature extraction and computational efficiency. However, their performance may vary depending on the dataset, the classification task, and the proportions of data used for training, validation, and testing. Therefore, comparing these models under different data-splitting configurations can help identify a suitable approach for skin condition and severity classification.
+
+% Although deep learning models can classify images, their predictions do not always make it clear which visual features influenced the results. This limitation is particularly important in medical image analysis, where understanding a model's predictions is necessary for evaluating its usefulness. Explainable Artificial Intelligence (XAI) methods can help address this issue by providing visual information about a model's decision-making process. One such method is Gradient-weighted Class Activation Mapping (Grad-CAM), which produces a heatmap highlighting image regions that contribute to a selected model prediction. In this study, Grad-CAM is used to examine the predictions made by the evaluated models, alongside a comparison of their classification performance and training time. By investigating different model architectures and dataset splits, this research aims to assess their suitability for skin condition classification and severity identification while providing visual explanations of the predictions.
+
+% \section{Problem Statement}
+% Conventional diagnosis of skin conditions primarily depends on visual examination by experienced dermatologists. Although this approach is effective, it may not always be readily available, especially in remote or resource-limited areas. Delays in diagnosis can result in disease progression and reduced treatment effectiveness. In addition, many existing automated skin analysis systems focus solely on disease classification without providing information about severity or explaining how predictions are made.\\
+% Another important limitation is the lack of practical tools for monitoring changes in skin conditions over time. Patients undergoing treatment often rely on subjective visual observation to determine whether their condition is improving. An intelligent system capable of estimating severity levels from skin images can provide a consistent and objective method for comparing images captured at different stages of treatment. Such a system can assist healthcare professionals and patients in monitoring disease progression or recovery while improving confidence through visual explanations.
+
+% \section{Research Objectives}
+% The primary objective of this research is to develop an explainable deep learning framework for automatic skin condition classification and severity estimation using transfer learning techniques. \\
+
+% The specific objectives of this study are:
+% \begin{itemize}
+%     \item To develop an automated skin condition classification system capable of identifying multiple skin conditions from image data.
+%     \item To estimate the severity or condition level associated with each identified skin condition.
+%     \item To implement and compare multiple transfer learning models, including EfficientNetB0, MobileNetV2, and ResNet50, for skin condition classification.
+%     \item To generate confidence scores for every skin condition–severity label, providing a comprehensive prediction rather than a single output.
+%     \item To incorporate Grad-CAM visualization to explain the model's decision-making process by highlighting influential image regions.
+% \end{itemize}
+% To provide a framework that can assist in monitoring changes in skin condition severity over time by comparing predictions obtained from images captured during different stages of treatment.
+
+% \section{Scope of the Study}
+% This research focuses on the classification of four skin condition categories: Acne, Burn, Eczema, and Normal skin. The study utilizes an image dataset with multiple severity or condition labels and employs transfer learning to train deep learning models. Three pre-trained CNN architectures - EfficientNetB0, MobileNetV2, and ResNet50 - are comparatively evaluated to determine their effectiveness for the proposed task.\\
+% The developed framework predicts confidence scores for each skin condition - severity label and provides Grad-CAM visualizations to improve model interpretability. The proposed system is intended to function as a computer-aided decision support tool and is not designed to replace professional medical diagnosis. Instead, it aims to assist users by providing preliminary assessments and visual explanations while supporting the monitoring of changes in skin condition severity throughout the treatment process.
+
+% \section{Organization of the Thesis}
+% The remainder of this thesis is organized as follows. Chapter 2 presents a review of the relevant literature on skin condition classification, transfer learning, and explainable artificial intelligence. Chapter 3 describes the research methodology, including dataset preparation, preprocessing, model development, training procedures, and evaluation metrics. Chapter 4 presents the experimental results, comparative analysis of the selected transfer learning models, and Grad-CAM visualizations. Finally, Chapter 5 concludes the study by summarizing the major findings, discussing limitations, and providing recommendations for future research.
+
+
+% \nomenclature{$ODI$}{One day International}
+% \nomenclature{$T20$}{Twenty Twenty}
+% \nomenclature{$ODI$}{One day International}
+% \nomenclature{$IPL$}{Indian Premier League}
+% \nomenclature{$ODI$}{One day International}
+% \nomenclature{$MR$}{Runs scored by Home team}
+% \nomenclature{$OR$}{Runs scored by the opponent team}
+% \nomenclature{$MRN$}{Home Team Run Rate}
+% \nomenclature{$ORN$}{Opponent Team Run Rate}
+% \nomenclature{$LBW$}{Leg before Wicket}

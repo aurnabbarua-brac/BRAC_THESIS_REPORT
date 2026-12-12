@@ -1,0 +1,29 @@
+\section*{Abstract}
+
+Identification of skin conditions of a human being can be an important topic for the human being. This study presents a 
+comparison of deep learning frameworks for multi-class classification of acne, eczema, burn, and normal with their severity 
+levels using MobileNetV3Small, MobileNetV3Large, MobileNetV2, MobileNet, EfficientNetB0, EfficientNetB7, InceptionV3, ResNet50, 
+VGG16, and VGG19 models. The system processes the mild, moderate, and severe levels of acne, eczema, and burn skin and oily, 
+dry, and normal conditions of normal skin. The evaluation was conducted using a modified dermatological dataset comprising 
+6995 labeled training images, 1170 labeled validation images, 1051 labeled internal test images, and 6932 labeled external 
+test images. Among the used models, VGG19 has the highest accuracy of 97.19\%, precision of 94.07\%, recall of 70.69\%, and AUC 
+of 99\%. For the interpretations, LIME, guided backpropagation, and occlusion maps are used, which confirm the model focus 
+areas, though LIME has a better visualization. The main focus of this study is to find the best framework for identifying the 
+skin conditions with severity levels. \\
+
+% Identification of skin conditions is important to improve appearance and skin health. 
+% Deep learning can help us classify skin condition from images and transfer learning can help us to use the pretrained models for doing this task. 
+% However, model performance depends on the model architecture and the data used for training. 
+% Additionally, visual explanations can help users to know the detailed condition of each region of their skins. 
+% This study analyzes EfficientNetB0, MobileNetV2 and ResNet50 for the identification of skin condition and the severity levels from images and Gradient-weighted Class Activation Mapping (Grad-CAM) to visualize regions with their predictions. 
+% This developed system classifies images into 12 labels across 4 categories: Acne, Eczema, Burn and Normal skin. The first 3 categories include mild, moderate and severe levels whereas the Normal category includes dry, oily and normal skin types. 
+% The models are trained using dataset with different splitting ratios and compared based on classification performance and inference time.
+% Among the evaluated configurations, ResNet50 with 90\% training and 5\% validation split achieved accuracy of 86.84\%, precision
+% of 87.22\%, recall of 86.84\%, F1-score of 86.79\%, and ROC-AUC of 99.27\%, with an inference time of 72.42 ms per image.
+% Grad-CAM provides visual explanations with model predictions highlighting image regions. 
+% These findings demonstrate that transfer learning and deep learning can offer promising results in explainable skin condition classification with severity levels. \\
+
+\vspace{1cm}
+
+\textbf{Keywords:} Skin condition classification with severity levels; Transfer learning; Deep learning; Explainable artificial intelligence (XAI); Convolutional neural networks.
+\pagebreak
