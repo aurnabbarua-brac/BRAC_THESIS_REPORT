@@ -152,7 +152,7 @@ Then I generated a metadata.json file which contains - image\_height, image\_wid
         "image_height": 224,
         "image_width": 224,
         "channels": 3,
-        "total_images": 9271,
+        "total_images": 9269,
         "total_labels": 12,
         "labels": [
             "Acne_Mild",
@@ -197,9 +197,9 @@ Then I generated a metadata.json file which contains - image\_height, image\_wid
             "11": "Normal_Oily"
         },
         "split_counts": {
-            "train": 7021,
-            "validation": 1187,
-            "test": 1063
+            "train": 6995,
+            "validation": 1170,
+            "test": 1051
         }
     }
     \end{verbatim}
@@ -212,8 +212,8 @@ I used MobileNetV3Small, MobileNetV3Large, MobileNetV2, MobileNet, EfficientNetB
     \item \textbf{base\_model.trainable = False}: It freezes the pretained model's weights so that they are not updated during training.
     % \item \textbf{Data Augmentation}: Used the horizontal flip, random rotation of factor 0.05 and random zoom of height and width factor of 0.1 to increase the diversity of the training images. 
     \item \textbf{GlobalAveragePooling2D}: It converts the 2D feature map into 1D feature vector by calculating the average value of each feature map.
-    \item \textbf{BatchNormalization}: It normalizes the activations of the layer during training. It makes the training more stable and can improve convergence.
-    \item \textbf{Dropout 0.3}: It randomly deactivates 30\% of the input units during each training step. It will reduce overfitting and improve the model's ability to generalize to unseen data.
+    % \item \textbf{BatchNormalization}: It normalizes the activations of the layer during training. It makes the training more stable and can improve convergence.
+    % \item \textbf{Dropout 0.3}: It randomly deactivates 30\% of the input units during each training step. It will reduce overfitting and improve the model's ability to generalize to unseen data.
     \item \textbf{Dense 256}: It creates a fully connected layer containing 256 neurons.
     % \item \textbf{UnitNormalization}: It normalizes a vector to have a unit length and performs L2 normalization by default. L2 normalization is the mathematical operation of scaling a vector so that its Euclidean (L2) norm becomes 1. The mathematical equation is -
     % \begin{equation}
