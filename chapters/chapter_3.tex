@@ -247,7 +247,8 @@ I used MobileNetV3Small, MobileNetV3Large, MobileNetV2, MobileNet, EfficientNetB
      \item \textbf{Sigmoid Activation}: It will convert each neuron's output into a value between 0 and 1. The mathematical equation - 
     \begin{equation}
         \sigma(x) = \frac{1}{1 + e^{-x}}
-    \end{equation}      
+    \end{equation}   
+    \addequationentry{Sigmoid Activation}   
 \end{itemize}
 \begin{figure}
     \centering
@@ -262,16 +263,23 @@ Figure \ref{fig:proposed_model_architecture} presents the architecture of the pr
 I used the hybrid loss function to improve the learning capability of a neural network by addressing different aspects of the learning problem. As a hybrid loss function, I used the sum of $ALPHA\_CL \times Supervised Contrasive Loss$, $BETA\_FOCAL \times Binary Focal Loss$ and $GAMMA\_SMOOTH \times Label Smoothing Loss$ where, $ALPHA\_CL$ = 0.10, $BETA\_FOCAL$ = 0.70, $GAMMA\_SMOOTH$ = 0.20. 
 \begin{itemize}
     \item \textbf{Binary Focal Loss}: It modified version of Binary Cross-Entropy (BCE) loss designed to address the problem of class imbalance and improve learning from difficult classification examples. The mathematical equation -
-    \begin{equation}
-    FL(p_t) = -\alpha_t (1-p_t)^\gamma \log(p_t) 
+   \begin{equation}
+    FL(p_t) = -\alpha_t (1-p_t)^\gamma \log(p_t)
     \label{eq:binary_focal_loss}
 \end{equation}
+\addequationentry{Binary Focal Loss}
+
 \begin{equation}
-    p_t = y p + (1-y)(1-p)
+    p_t = yp + (1-y)(1-p)
+    \label{eq:focal_probability}
 \end{equation}
+\addequationentry{Focal Loss Probability}
+
 \begin{equation}
     \alpha_t = y\alpha + (1-y)(1-\alpha)
+    \label{eq:focal_alpha}
 \end{equation}
+\addequationentry{Focal Loss Class Weight}
 
 where,
 \begin{itemize}
@@ -291,6 +299,8 @@ where,
     y(1-\epsilon) + 0.5\epsilon
     \label{eq:label_smoothing}
 \end{equation}
+\addequationentry{Label Smoothing}
+
 \begin{equation}
     L_{\text{BCE}} =
     -\left[
@@ -299,6 +309,8 @@ where,
     \right]
     \label{eq:binary_cross_entropy}
 \end{equation}
+\addequationentry{Binary Cross-Entropy Loss}
+
 \begin{equation}
     L_{\text{LS}} =
     \frac{1}{N}
@@ -306,7 +318,7 @@ where,
     L_{\text{BCE}}^{(i)}
     \label{eq:label_smoothing_loss}
 \end{equation}
-
+\addequationentry{Label Smoothing Loss}
 where, 
 \begin{itemize}
     \item $y$ = Original binary ground-truth label (0 or 1).
@@ -324,14 +336,20 @@ where,
     \frac{\mathbf{h}_i}{\|\mathbf{h}_i\|_2}
     \label{eq:embedding_normalization}
 \end{equation}
+\addequationentry{Embedding Normalization}
+
 \begin{equation}
     s_{ij} = \mathbf{z}_i^T \mathbf{z}_j
     \label{eq:cosine_similarity}
 \end{equation}
+\addequationentry{Cosine Similarity}
+
 \begin{equation}
     q_{ij} = \frac{s_{ij}}{\tau}
     \label{eq:temperature_scaling}
 \end{equation}
+\addequationentry{Temperature Scaling}
+
 \begin{equation}
     M_{ij} =
     \begin{cases}
@@ -341,6 +359,8 @@ where,
     \end{cases}
     \label{eq:positive_pair_mask}
 \end{equation}
+\addequationentry{Positive Pair Mask}
+
 \begin{equation}
     \log P_{ij} =
     q_{ij} -
@@ -350,6 +370,8 @@ where,
     \right)
     \label{eq:contrastive_log_probability}
 \end{equation}
+\addequationentry{Contrastive Log Probability}
+
 \begin{equation}
     L_i =
     -\frac{1}{|P(i)|}
@@ -357,12 +379,15 @@ where,
     \log P_{ij}
     \label{eq:individual_contrastive_loss}
 \end{equation}
+\addequationentry{Individual Contrastive Loss}
+
 \begin{equation}
     L_{\text{contrastive}} =
     \frac{1}{|\mathcal{V}|}
     \sum_{i \in \mathcal{V}} L_i
     \label{eq:supervised_contrastive_loss}
 \end{equation}
+\addequationentry{Supervised Contrastive Loss}
 
 where,
 \begin{itemize}
@@ -406,27 +431,37 @@ After building the model, I compiled it as follows -
             \frac{\text{Number of Correct Binary Predictions}}
             {\text{Total Number of Binary Predictions}}
         \end{equation}
+        \addequationentry{Binary Accuracy}
         \item Precision: It measures how many of the positive predictions made by the model are actually correct. The mathematical equation is -
         \begin{equation}
             \text{Precision} = \frac{TP}{TP+FP}
         \end{equation}
+        \addequationentry{Precision}
         where, TP = True True Positives and FP = False Positives.
         \item Recall: It measures how many of the actual positive cases the model successfully identifies. The mathematical equation -
         \begin{equation}
             \text{Recall} = \frac{TP}{TP+FN}
         \end{equation}
+        \addequationentry{Recall}
         where, TP = True Positives and FN = False Negatives
         \item AUC (Area Under the Curve): It measures how well the model distinguishes between positive and negative classes across different classification thresholds. The mathematical equation -
         \begin{equation}
-            TPR = \frac{TP}{TP+FN}
-        \end{equation}
-        \begin{equation}
-            FPR = \frac{FP}{FP+TN}
-        \end{equation}
-        \begin{equation}
-            AUC = \int_{0}^{1} TPR(FPR)\,d(FPR)
-        \end{equation}
-        
+    TPR = \frac{TP}{TP+FN}
+    \label{eq:true_positive_rate}
+    \end{equation}
+    \addequationentry{True Positive Rate}
+
+    \begin{equation}
+        FPR = \frac{FP}{FP+TN}
+        \label{eq:false_positive_rate}
+    \end{equation}
+    \addequationentry{False Positive Rate}
+
+    \begin{equation}
+        AUC = \int_{0}^{1} TPR(FPR)\,d(FPR)
+        \label{eq:area_under_curve}
+    \end{equation}
+    \addequationentry{Area Under the ROC Curve}
         where, TPR = True Positive Rate and FPR = False Positive Rate
     \end{itemize}
 \end{enumerate}
@@ -469,3 +504,9 @@ This chapter describes the whole methodology of the proposed framework. It descr
     \label{fig:research_methodology}
 \end{figure}
 
+\nomenclature{MCDID-SL}{Multi-Class Skin Disease Image Dataset with Severity Levels}
+\nomenclature{ODN-STD}{Oily, Dry and Normal Skin Types Dataset}
+\nomenclature{SBD}{Skin Burn Dataset}
+\nomenclature{RGB}{Red, Green, Blue}
+\nomenclature{CSV}{Comma-Separated Values}
+\nomenclature{BCE}{Binary Cross-Entropy}

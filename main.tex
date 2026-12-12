@@ -44,15 +44,17 @@
 % \usepackage{rotating} %  for rotating a table
 \usepackage[table]{xcolor} % set color in a table cell
 \usepackage{multirow} % for using multirow in a table
-% \usepackage{tocloft}
 
-% % Create List of Equations
-% \newlistof{equations}{loe}{List of Equations}
 
-% % Command to add equations to the list
-% \newcommand{\equationentry}[1]{%
-%     \addcontentsline{loe}{equations}{\protect\numberline{\theequation}#1}%
-% }
+\usepackage{tocloft}
+
+% List of Equations
+\newlistof{equations}{loe}{List of Equations}
+\newcommand{\addequationentry}[1]{%
+    \addcontentsline{loe}{equations}{%
+        \protect\numberline{\theequation}\hspace{0.8em}#1%
+    }%
+}
 
 \usepackage[normalem]{ulem} % The ulem package provides various types of underlining that can stretch between words and be broken across lines.
 
@@ -67,6 +69,7 @@
 \urlstyle{same}
 
 \setlength{\parindent}{0em} % To control Indentation of paragraphs 
+\setlength{\cftfignumwidth}{3em}
 
 \usepackage{nomencl} % The nomenclature package can be used to generate and format a nomenclature using MakeIndex.
 \renewcommand{\nompreamble}{The next list describes several symbols \& abbreviation that will be later used within the body of the document}
@@ -129,12 +132,16 @@
 \phantomsection
 \addcontentsline{toc}{chapter}{Table of Contents} % Add Table of Contents in TOC
 \tableofcontents % To  generation of the Table of Contents
-
-\listoffigures % To  generation of the List of Figure
-\listoftables % To  generation of the Tables of Figure
-% \listofequations
+\clearpage
 \printnomenclature % TO  generation of the Nomenclature file
 \addcontentsline{toc}{chapter}{Nomenclature}
+\clearpage
+\listoftables % To  generation of the Tables of Figure
+\clearpage
+\listoffigures % To  generation of the List of Figure
+\clearpage
+\addcontentsline{toc}{chapter}{List of Equations}
+\listofequations
 \cleardoublepage
 
 \pagenumbering{arabic} % To use page number 1,2,3 ..
