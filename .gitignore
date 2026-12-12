@@ -17,6 +17,8 @@
 *.toc
 *.vrb
 *.xdv
+*.loe
+*.nls
 
 # Common LaTeX auxiliary directories
 _build/
